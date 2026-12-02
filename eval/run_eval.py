@@ -20,7 +20,8 @@ KIND = {"review_comment": "行内评审评论（针对某段代码）", "review"
 
 def agy(prompt, model):
     for _ in range(3):
-        p = subprocess.run([AGY, "-p", prompt, "--disable-slash-commands", "--model", model],
+        p = subprocess.run([AGY, "-p", "不要调用任何工具，不要读文件、不要上网，直接根据下面的文字作答。\n\n" + prompt,
+                            "--disable-slash-commands", "--model", model, "--print-timeout", "600s"],
                            capture_output=True, text=True, timeout=900, cwd="/tmp")
         m = re.search(r"\[.*\]", p.stdout, re.S)
         if m:
@@ -65,7 +66,7 @@ def predict(cond):
     rules = open(os.path.join(ROOT, "rules", "compact.txt"), encoding="utf-8").read() if cond == "rules" else ""
     who = "评审者是 poteto（Lauren Tan，React Compiler 核心团队成员）。"
     extra = f"\n下面是从她的公开工程实践归纳出的规则，请用它们来推断她会关注什么：\n{rules}\n" if rules else ""
-    for b in batches(xs, 10):
+    for b in batches(xs, 23):
         items = "\n\n".join(f"#{i}\n{context(x)}" for i, x in enumerate(b))
         prompt = (f"{who}{extra}\n对下面每个情境，预测她留下的这条评论最可能属于哪一类（只选一个字母）。你看不到评论原文。\n类目表：\n{CB}\n\n{items}\n\n"
                   f"只输出 JSON 数组，形如 [{{\"i\":0,\"label\":\"C\"}}, ...]，不要别的文字。")
