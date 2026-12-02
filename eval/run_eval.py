@@ -19,10 +19,10 @@ CB = "\n".join(f"{k}: {v}" for k, v in CODEBOOK.items())
 KIND = {"review_comment": "行内评审评论（针对某段代码）", "review": "评审总结（提交 review 时写的话）", "issue_comment": "PR 对话区评论"}
 
 def agy(prompt, model):
-    for _ in range(3):
+    for _ in range(2):
         p = subprocess.run([AGY, "-p", "不要调用任何工具，不要读文件、不要上网，直接根据下面的文字作答。\n\n" + prompt,
-                            "--disable-slash-commands", "--model", model, "--print-timeout", "600s"],
-                           capture_output=True, text=True, timeout=900, cwd="/tmp")
+                            "--disable-slash-commands", "--model", model, "--print-timeout", "400s"],
+                           capture_output=True, text=True, timeout=420, cwd="/tmp")
         m = re.search(r"\[.*\]", p.stdout, re.S)
         if m:
             try:
@@ -31,6 +31,20 @@ def agy(prompt, model):
                 pass
         time.sleep(5)
     raise RuntimeError("agy 未返回合法 JSON：" + (p.stdout + p.stderr)[-300:])
+
+def agy_batch(make_prompt, b, model):
+    """整批失败时退回逐条，避免单条长文本卡住整批。"""
+    try:
+        return {r["i"]: r["label"] for r in agy(make_prompt(b), model)}
+    except Exception:
+        res = {}
+        for i, x in enumerate(b):
+            try:
+                r = agy(make_prompt([x]), model)
+                res[i] = r[0]["label"]
+            except Exception:
+                res[i] = "?"
+        return res
 
 def load():
     return [json.loads(l) for l in open(DATA, encoding="utf-8")]
@@ -49,11 +63,12 @@ def label2():
     out = os.path.join(HERE, "labels_agy.jsonl")
     done = {json.loads(l)["url"] for l in open(out)} if os.path.exists(out) else set()
     xs = [x for x in load() if x["url"] not in done]
-    for b in batches(xs, 12):
+    def mk(b):
         items = "\n\n".join(f"#{i}\n评论原文：{x['body'][:1200]}" for i, x in enumerate(b))
-        prompt = (f"你是独立标注者。下面是一位代码评审者在 GitHub PR 上写的评论。按类目表给每条评论选一个最主要的类别（只选一个字母）。\n类目表：\n{CB}\n\n"
+        return (f"你是独立标注者。下面是一位代码评审者在 GitHub PR 上写的评论。按类目表给每条评论选一个最主要的类别（只选一个字母）。\n类目表：\n{CB}\n\n"
                   f"{items}\n\n只输出 JSON 数组，形如 [{{\"i\":0,\"label\":\"C\"}}, ...]，不要别的文字。")
-        res = {r["i"]: r["label"] for r in agy(prompt, LABEL_MODEL)}
+    for b in batches(xs, 6):
+        res = agy_batch(mk, b, LABEL_MODEL)
         with open(out, "a") as f:
             for i, x in enumerate(b):
                 f.write(json.dumps({"url": x["url"], "label": res.get(i, "?"), "by": LABEL_MODEL}, ensure_ascii=False) + "\n")
@@ -66,11 +81,12 @@ def predict(cond):
     rules = open(os.path.join(ROOT, "rules", "compact.txt"), encoding="utf-8").read() if cond == "rules" else ""
     who = "评审者是 poteto（Lauren Tan，React Compiler 核心团队成员）。"
     extra = f"\n下面是从她的公开工程实践归纳出的规则，请用它们来推断她会关注什么：\n{rules}\n" if rules else ""
-    for b in batches(xs, 23):
+    def mk(b):
         items = "\n\n".join(f"#{i}\n{context(x)}" for i, x in enumerate(b))
-        prompt = (f"{who}{extra}\n对下面每个情境，预测她留下的这条评论最可能属于哪一类（只选一个字母）。你看不到评论原文。\n类目表：\n{CB}\n\n{items}\n\n"
+        return (f"{who}{extra}\n对下面每个情境，预测她留下的这条评论最可能属于哪一类（只选一个字母）。你看不到评论原文。\n类目表：\n{CB}\n\n{items}\n\n"
                   f"只输出 JSON 数组，形如 [{{\"i\":0,\"label\":\"C\"}}, ...]，不要别的文字。")
-        res = {r["i"]: r["label"] for r in agy(prompt, MODEL)}
+    for b in batches(xs, 12):
+        res = agy_batch(mk, b, MODEL)
         with open(out, "a") as f:
             for i, x in enumerate(b):
                 f.write(json.dumps({"url": x["url"], "label": res.get(i, "?"), "cond": cond, "model": MODEL}, ensure_ascii=False) + "\n")
