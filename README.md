@@ -11,7 +11,7 @@
 目标是提高团队做事的效率和质量，不是模仿她这个人。
 
 - [`SKILL.md`](SKILL.md)：agent 直接加载用的入口。
-- [`rules/`](rules/README.md)：23 条规则。每条写明情境、她的选择、放弃了什么、反例、时间和出处。
+- [`rules/`](rules/README.md)：当前是 v2（20 条）。v1 的 23 条冻结保留，官方成绩未通过。每条写明情境、她的选择、放弃了什么、反例、时间和出处。
 - [`evidence.md`](evidence.md)：原料清单、交叉印证、时间演变；[`evidence.jsonl`](evidence.jsonl) 是机器可读的引文表。
 - [`voice.md`](voice.md)：语气层，**默认关闭**，只改措辞不改判断。
 - [`FIDELITY.md`](FIDELITY.md)：成绩单，过没过都照写。
