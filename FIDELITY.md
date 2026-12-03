@@ -64,3 +64,27 @@
 | 上述 73 条里去掉「认可/感谢」（F）后的 56 条 | 无数据 | 22/56（39.3%） | — |
 
 当时的偏离：High/Medium 反复 503，第二标注混用 High/Medium/Low，预测改用 Low；随后 429 中断。没有付费，没有改规则。
+
+
+---
+
+## 规则 v2（进行中，主指标尚未跑）
+
+v1 的成绩不变，见上文。v2 是单独版本，规则在 [`rules/v2/`](rules/v2/README.md)，相对 v1 的改动见 [`rules/v2/CHANGES.md`](rules/v2/CHANGES.md)。v1 的 23 条冻结在 [`rules/v1/`](rules/v1/README.md)。
+
+已完成：
+
+- v1 官方集错题分析：[`eval/v1_error_analysis.md`](eval/v1_error_analysis.md)
+- v2 规则 20 条，引文 48/48 逐字一致
+- 新官方集已预注册并封存：40 条，来自 reactjs 组织（主要是 react.dev），与 v1 的 91 条无重叠。协议：[holdout/v2/PROTOCOL.md](holdout/v2/PROTOCOL.md)
+- 标注者一（Grok Bot，也是 v2 规则作者）已在协议提交之后标完 40 条，见 [`eval/labels_v2_primary.jsonl`](eval/labels_v2_primary.jsonl)。没有独立的第二标注者，不宣称 κ。
+
+未完成，因此 **不能判定 v2 通过或失败**：
+
+- 计划用与 v1 补跑相同的 happy 本机 ollama `qwen3.8:27b` 跑基线组和规则组。2026-12-02 约 23:50 ET 起，happy 处于离线，无法调用该模型。
+- 没有改用 Grok Bot 来凑预测。标注者一在标金标准时已经读过这 40 条正文，再由同一人做「看不见正文」的预测，不是盲测，不能当成官方分数。
+- 脚本已写好，待 happy 重新上线后跑：[`eval/run_v2_ollama.py`](eval/run_v2_ollama.py)
+
+收题限制（协议里已写）：在 react/react 上，v1 用过的 PR 之外，没有再找到正文不少于 15 字符的新评论（149 个新 PR 只有空 Approve 和短感谢）。所以官方集改到了 reactjs 组织的文档和示例仓，条数更少，和 v1 不完全同类。
+
+盲辨、她本人确认、团队 A/B 仍未做。12 条未来预测仍封存。
