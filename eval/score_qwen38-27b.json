@@ -1,0 +1,90 @@
+{
+ "model": "ollama/qwen3.8:27b",
+ "host": "happy local ollama 127.0.0.1:11434",
+ "n_all": 91,
+ "kappa_unchanged": 0.806,
+ "n_agree": 76,
+ "agree_rules_hits": [
+  21,
+  76
+ ],
+ "agree_rules": 0.276,
+ "agree_baseline_hits": [
+  29,
+  76
+ ],
+ "agree_baseline": 0.382,
+ "agree_diff": -0.105,
+ "primary_threshold": "rules >= 0.50 AND rules - baseline >= 0.10, gold=primary, on agreed items",
+ "primary_pass": false,
+ "agree_majority_class": [
+  "F",
+  0.237
+ ],
+ "all_rules_vs_primary_hits": [
+  23,
+  91
+ ],
+ "all_rules_vs_primary": 0.253,
+ "all_baseline_vs_primary_hits": [
+  31,
+  91
+ ],
+ "all_baseline_vs_primary": 0.341,
+ "all_rules_vs_agy": 0.319,
+ "all_baseline_vs_agy": 0.407,
+ "agree_nonF_n": 58,
+ "agree_nonF_rules_hits": [
+  17,
+  58
+ ],
+ "agree_nonF_rules": 0.293,
+ "agree_nonF_baseline_hits": [
+  22,
+  58
+ ],
+ "agree_nonF_baseline": 0.379,
+ "label_dist_primary_agree": {
+  "F": 18,
+  "C": 6,
+  "D": 10,
+  "E": 13,
+  "G": 8,
+  "B": 13,
+  "A": 8
+ },
+ "pred_dist_rules_agree": {
+  "C": 30,
+  "A": 8,
+  "F": 6,
+  "D": 3,
+  "B": 23,
+  "G": 5,
+  "E": 1
+ },
+ "pred_dist_baseline_agree": {
+  "C": 29,
+  "A": 9,
+  "F": 12,
+  "G": 8,
+  "E": 7,
+  "B": 11
+ },
+ "pred_dist_rules_all": {
+  "C": 36,
+  "A": 10,
+  "F": 6,
+  "B": 28,
+  "D": 3,
+  "E": 2,
+  "G": 6
+ },
+ "pred_dist_baseline_all": {
+  "C": 35,
+  "A": 11,
+  "F": 12,
+  "B": 15,
+  "G": 8,
+  "E": 10
+ }
+}
