@@ -32,3 +32,11 @@
 - 基线预测有效写入 88/91 条后，agy 返回 HTTP 429：`Individual quota reached... Resets in 158h`。未付费升级。
 - 最后 3 条基线与规则组全部尝试均失败（规则组 5 条 `?` 已从仓库删除，不计入成绩）。
 - 主指标（带规则 vs 基线）本轮无法判定。κ 与引文核对不受影响。
+
+## 偏离记录（2026-12-02 20:41 ET 之后：改用可用模型补跑两组）
+
+哈啦同意改用可用模型、允许成本，把基线组和规则组都跑完。agy 当时已不可用（先是 429 额度，探测时变为 403「Gemini Code Assist is not available in this location」），本轮不再调用 agy。
+
+模型选择：在用户的 Linux 机器 happy 上探测到本机 ollama（127.0.0.1:11434）可用。该机没有 DeepSeek 模型，可用的最大聊天模型是 `qwen3.8:27b`。一次结构化标签探测在关闭 think、约 6 秒内返回了合法 JSON。两组都用这一模型，上下文 `num_ctx=16384`（规则组提示超过默认 4096），temperature 0，seed 0。提示词结构与 `eval/run_eval.py` 的 `predict()` 相同，不提供评论原文。
+
+旧的 agy 基线文件（`eval/pred_baseline.jsonl`，88 条）和当时的成绩保留作中断记录，不并入本轮主指标。
