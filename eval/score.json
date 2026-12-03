@@ -1,0 +1,44 @@
+{
+ "kappa": 0.806,
+ "n_all": 91,
+ "n_agree": 76,
+ "n_baseline_valid": 88,
+ "n_agree_with_baseline": 73,
+ "n_rules_valid": 0,
+ "baseline_vs_primary_all88": 0.42,
+ "baseline_vs_agy_all88": 0.432,
+ "baseline_on_agree": 0.452,
+ "majority_class_on_agree": [
+  "F",
+  0.233
+ ],
+ "majority_class_full_agree": [
+  "F",
+  0.237
+ ],
+ "agree_nonF_n": 56,
+ "baseline_on_agree_nonF": 0.393,
+ "label_dist_primary_agree_b": {
+  "F": 17,
+  "C": 6,
+  "D": 10,
+  "E": 12,
+  "G": 7,
+  "B": 13,
+  "A": 8
+ },
+ "pred_dist_baseline": {
+  "F": 28,
+  "G": 6,
+  "A": 9,
+  "E": 6,
+  "D": 4,
+  "C": 14,
+  "B": 6
+ },
+ "missing_baseline_urls": [
+  "https://github.com/react/react/pull/25974#pullrequestreview-1241311712",
+  "https://github.com/react/react/pull/25881#issuecomment-1349314568",
+  "https://github.com/react/react/pull/25834#discussion_r1041646563"
+ ]
+}
