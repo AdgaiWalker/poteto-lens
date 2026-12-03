@@ -19,32 +19,35 @@ CB = "\n".join(f"{k}: {v}" for k, v in CODEBOOK.items())
 KIND = {"review_comment": "行内评审评论（针对某段代码）", "review": "评审总结（提交 review 时写的话）", "issue_comment": "PR 对话区评论"}
 
 def agy(prompt, model):
-    for _ in range(2):
-        p = subprocess.run([AGY, "-p", "不要调用任何工具，不要读文件、不要上网，直接根据下面的文字作答。\n\n" + prompt,
-                            "--disable-slash-commands", "--model", model, "--print-timeout", "400s"],
-                           capture_output=True, text=True, timeout=420, cwd="/tmp")
-        m = re.search(r"\[.*\]", p.stdout, re.S)
+    last = ""
+    for attempt in range(3):
+        try:
+            p = subprocess.run(
+                [AGY, "-p", "不要调用任何工具，不要读文件、不要上网，直接根据下面的文字作答。\n\n" + prompt,
+                 "--disable-slash-commands", "--model", model, "--print-timeout", "180s"],
+                capture_output=True, text=True, timeout=200, cwd="/tmp")
+        except subprocess.TimeoutExpired as e:
+            last = "timeout " + str(e)
+            time.sleep(8)
+            continue
+        last = (p.stdout or "") + (p.stderr or "")
+        m = re.search(r"\[.*\]", p.stdout or "", re.S)
         if m:
             try:
                 return json.loads(m.group(0))
             except json.JSONDecodeError:
                 pass
-        time.sleep(5)
-    raise RuntimeError("agy 未返回合法 JSON：" + (p.stdout + p.stderr)[-300:])
+        wait = 20 if "503" in last or "No capacity" in last or "UNAVAILABLE" in last else 6
+        time.sleep(wait)
+    raise RuntimeError("agy 未返回合法 JSON：" + last[-400:])
 
-def agy_batch(make_prompt, b, model):
-    """整批失败时退回逐条，避免单条长文本卡住整批。"""
-    try:
-        return {r["i"]: r["label"] for r in agy(make_prompt(b), model)}
-    except Exception:
-        res = {}
-        for i, x in enumerate(b):
-            try:
-                r = agy(make_prompt([x]), model)
-                res[i] = r[0]["label"]
-            except Exception:
-                res[i] = "?"
-        return res
+def one_label(make_prompt, x, model):
+    r = agy(make_prompt([x]), model)
+    if isinstance(r, list) and r:
+        return r[0].get("label", "?")
+    if isinstance(r, dict):
+        return r.get("label", "?")
+    return "?"
 
 def load():
     return [json.loads(l) for l in open(DATA, encoding="utf-8")]
@@ -67,12 +70,15 @@ def label2():
         items = "\n\n".join(f"#{i}\n评论原文：{x['body'][:1200]}" for i, x in enumerate(b))
         return (f"你是独立标注者。下面是一位代码评审者在 GitHub PR 上写的评论。按类目表给每条评论选一个最主要的类别（只选一个字母）。\n类目表：\n{CB}\n\n"
                   f"{items}\n\n只输出 JSON 数组，形如 [{{\"i\":0,\"label\":\"C\"}}, ...]，不要别的文字。")
-    for b in batches(xs, 6):
-        res = agy_batch(mk, b, LABEL_MODEL)
+    for i, x in enumerate(xs):
+        lab = "?"
+        try:
+            lab = one_label(mk, x, LABEL_MODEL)
+        except Exception as e:
+            print("label2_err", i, e, flush=True)
         with open(out, "a") as f:
-            for i, x in enumerate(b):
-                f.write(json.dumps({"url": x["url"], "label": res.get(i, "?"), "by": LABEL_MODEL}, ensure_ascii=False) + "\n")
-        print("label2", len(b), flush=True)
+            f.write(json.dumps({"url": x["url"], "label": lab, "by": LABEL_MODEL}, ensure_ascii=False) + "\n")
+        print("label2", i + 1, "/", len(xs), lab, flush=True)
 
 def predict(cond):
     out = os.path.join(HERE, f"pred_{cond}.jsonl")
@@ -85,12 +91,15 @@ def predict(cond):
         items = "\n\n".join(f"#{i}\n{context(x)}" for i, x in enumerate(b))
         return (f"{who}{extra}\n对下面每个情境，预测她留下的这条评论最可能属于哪一类（只选一个字母）。你看不到评论原文。\n类目表：\n{CB}\n\n{items}\n\n"
                   f"只输出 JSON 数组，形如 [{{\"i\":0,\"label\":\"C\"}}, ...]，不要别的文字。")
-    for b in batches(xs, 12):
-        res = agy_batch(mk, b, MODEL)
+    for i, x in enumerate(xs):
+        lab = "?"
+        try:
+            lab = one_label(mk, x, MODEL)
+        except Exception as e:
+            print("predict_err", cond, i, e, flush=True)
         with open(out, "a") as f:
-            for i, x in enumerate(b):
-                f.write(json.dumps({"url": x["url"], "label": res.get(i, "?"), "cond": cond, "model": MODEL}, ensure_ascii=False) + "\n")
-        print("predict", cond, len(b), flush=True)
+            f.write(json.dumps({"url": x["url"], "label": lab, "cond": cond, "model": MODEL}, ensure_ascii=False) + "\n")
+        print("predict", cond, i + 1, "/", len(xs), lab, flush=True)
 
 def kappa(a, b):
     n = len(a); labels = sorted(set(a) | set(b))
