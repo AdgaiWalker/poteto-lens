@@ -1,0 +1,350 @@
+{
+ "DIAGNOSTIC": true,
+ "not_official": true,
+ "note": "Uses already published v2 official predictions and annotator-1 labels. Does not change official scores. Does not retune rules.",
+ "n": 40,
+ "official_frozen": {
+  "rules": "19/40 (47.5%)",
+  "baseline": "18/40 (45.0%)",
+  "delta_pp": 2.5,
+  "pass": false
+ },
+ "outcome_counts": {
+  "both_right": 13,
+  "rules_helped": 6,
+  "rules_hurt": 5,
+  "both_wrong_same": 13,
+  "both_wrong_diff": 3
+ },
+ "confusion_baseline": {
+  "A": {
+   "A": 0,
+   "B": 1,
+   "C": 0,
+   "D": 0,
+   "E": 1,
+   "F": 0,
+   "G": 0
+  },
+  "B": {
+   "A": 0,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "E": 1,
+   "F": 0,
+   "G": 2
+  },
+  "C": {
+   "A": 1,
+   "B": 0,
+   "C": 1,
+   "D": 0,
+   "E": 3,
+   "F": 0,
+   "G": 1
+  },
+  "D": {
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "E": 0,
+   "F": 0,
+   "G": 0
+  },
+  "E": {
+   "A": 0,
+   "B": 0,
+   "C": 1,
+   "D": 1,
+   "E": 12,
+   "F": 0,
+   "G": 0
+  },
+  "F": {
+   "A": 2,
+   "B": 0,
+   "C": 1,
+   "D": 0,
+   "E": 2,
+   "F": 3,
+   "G": 0
+  },
+  "G": {
+   "A": 0,
+   "B": 0,
+   "C": 1,
+   "D": 0,
+   "E": 0,
+   "F": 3,
+   "G": 1
+  }
+ },
+ "confusion_rules": {
+  "A": {
+   "A": 2,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "E": 0,
+   "F": 0,
+   "G": 0
+  },
+  "B": {
+   "A": 0,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "E": 0,
+   "F": 0,
+   "G": 3
+  },
+  "C": {
+   "A": 2,
+   "B": 0,
+   "C": 2,
+   "D": 0,
+   "E": 0,
+   "F": 0,
+   "G": 2
+  },
+  "D": {
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "E": 0,
+   "F": 0,
+   "G": 0
+  },
+  "E": {
+   "A": 0,
+   "B": 0,
+   "C": 2,
+   "D": 1,
+   "E": 10,
+   "F": 1,
+   "G": 0
+  },
+  "F": {
+   "A": 2,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "E": 4,
+   "F": 2,
+   "G": 0
+  },
+  "G": {
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "E": 0,
+   "F": 3,
+   "G": 2
+  }
+ },
+ "label_dist_gold": {
+  "B": 5,
+  "F": 8,
+  "C": 6,
+  "A": 2,
+  "G": 5,
+  "E": 14
+ },
+ "pred_dist_baseline": {
+  "B": 2,
+  "C": 5,
+  "F": 6,
+  "A": 3,
+  "E": 19,
+  "G": 4,
+  "D": 1
+ },
+ "pred_dist_rules": {
+  "C": 5,
+  "G": 7,
+  "F": 6,
+  "A": 6,
+  "E": 14,
+  "B": 1,
+  "D": 1
+ },
+ "by_repo": {
+  "reactjs/server-components-demo": {
+   "n": 8,
+   "baseline": 0.375,
+   "rules": 0.375
+  },
+  "reactjs/rfcs": {
+   "n": 1,
+   "baseline": 0.0,
+   "rules": 0.0
+  },
+  "reactjs/react.dev": {
+   "n": 31,
+   "baseline": 0.4839,
+   "rules": 0.5161
+  }
+ },
+ "by_diff": {
+  "has_diff": {
+   "n": 23,
+   "baseline": 0.6087,
+   "rules": 0.5652
+  },
+  "no_diff": {
+   "n": 17,
+   "baseline": 0.2353,
+   "rules": 0.3529
+  }
+ },
+ "by_kind": {
+  "issue_comment": {
+   "n": 13,
+   "baseline": 0.1538,
+   "rules": 0.3846
+  },
+  "review": {
+   "n": 3,
+   "baseline": 0.6667,
+   "rules": 0.3333
+  },
+  "review_comment": {
+   "n": 24,
+   "baseline": 0.5833,
+   "rules": 0.5417
+  }
+ },
+ "rules_hurt_items": [
+  {
+   "repo": "reactjs/server-components-demo",
+   "kind": "review_comment",
+   "has_path": true,
+   "has_diff": true,
+   "gold": "B",
+   "baseline": "B",
+   "rules": "C",
+   "url": "https://github.com/reactjs/server-components-demo/pull/10#discussion_r547249572"
+  },
+  {
+   "repo": "reactjs/server-components-demo",
+   "kind": "issue_comment",
+   "has_path": false,
+   "has_diff": false,
+   "gold": "F",
+   "baseline": "F",
+   "rules": "E",
+   "url": "https://github.com/reactjs/server-components-demo/pull/40#issuecomment-754177351"
+  },
+  {
+   "repo": "reactjs/react.dev",
+   "kind": "review_comment",
+   "has_path": true,
+   "has_diff": true,
+   "gold": "E",
+   "baseline": "E",
+   "rules": "C",
+   "url": "https://github.com/reactjs/react.dev/pull/6173#discussion_r1270889781"
+  },
+  {
+   "repo": "reactjs/react.dev",
+   "kind": "review_comment",
+   "has_path": true,
+   "has_diff": true,
+   "gold": "E",
+   "baseline": "E",
+   "rules": "F",
+   "url": "https://github.com/reactjs/react.dev/pull/6862#discussion_r1598773170"
+  },
+  {
+   "repo": "reactjs/react.dev",
+   "kind": "review",
+   "has_path": false,
+   "has_diff": false,
+   "gold": "F",
+   "baseline": "F",
+   "rules": "E",
+   "url": "https://github.com/reactjs/react.dev/pull/7779#pullrequestreview-2794431646"
+  }
+ ],
+ "rules_helped_items": [
+  {
+   "repo": "reactjs/server-components-demo",
+   "kind": "issue_comment",
+   "has_path": false,
+   "has_diff": false,
+   "gold": "A",
+   "baseline": "E",
+   "rules": "A",
+   "url": "https://github.com/reactjs/server-components-demo/pull/23#issuecomment-750265566"
+  },
+  {
+   "repo": "reactjs/server-components-demo",
+   "kind": "issue_comment",
+   "has_path": false,
+   "has_diff": false,
+   "gold": "A",
+   "baseline": "B",
+   "rules": "A",
+   "url": "https://github.com/reactjs/server-components-demo/pull/23#issuecomment-750928167"
+  },
+  {
+   "repo": "reactjs/react.dev",
+   "kind": "review_comment",
+   "has_path": true,
+   "has_diff": true,
+   "gold": "C",
+   "baseline": "E",
+   "rules": "C",
+   "url": "https://github.com/reactjs/react.dev/pull/6173#discussion_r1271031325"
+  },
+  {
+   "repo": "reactjs/react.dev",
+   "kind": "review_comment",
+   "has_path": true,
+   "has_diff": true,
+   "gold": "B",
+   "baseline": "E",
+   "rules": "B",
+   "url": "https://github.com/reactjs/react.dev/pull/7246#discussion_r1813161245"
+  },
+  {
+   "repo": "reactjs/react.dev",
+   "kind": "issue_comment",
+   "has_path": false,
+   "has_diff": false,
+   "gold": "F",
+   "baseline": "C",
+   "rules": "F",
+   "url": "https://github.com/reactjs/react.dev/pull/7768#issuecomment-2822745739"
+  },
+  {
+   "repo": "reactjs/react.dev",
+   "kind": "issue_comment",
+   "has_path": false,
+   "has_diff": false,
+   "gold": "G",
+   "baseline": "C",
+   "rules": "G",
+   "url": "https://github.com/reactjs/react.dev/pull/8053#issuecomment-3423082982"
+  }
+ ],
+ "both_wrong_same_gold_dist": {
+  "F": 4,
+  "C": 2,
+  "G": 3,
+  "E": 2,
+  "B": 2
+ },
+ "both_wrong_same_pred_dist": {
+  "A": 3,
+  "G": 3,
+  "F": 3,
+  "E": 2,
+  "C": 1,
+  "D": 1
+ }
+}
