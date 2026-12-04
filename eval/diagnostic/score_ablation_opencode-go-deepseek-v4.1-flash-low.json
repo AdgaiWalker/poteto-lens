@@ -1,0 +1,759 @@
+{
+ "DIAGNOSTIC": true,
+ "not_official": true,
+ "model_requested": "opencode-go/deepseek-v4.1-flash",
+ "meta": {
+  "n_all": 91,
+  "n_agreed": 76,
+  "no_path": 42,
+  "no_diff": 50,
+  "no_pr_body": 0,
+  "thread_before_empty": 6
+ },
+ "conditions": {
+  "C0": {
+   "baseline_n": 91,
+   "rules_n": 91,
+   "incomplete": false,
+   "pred_models_baseline": [
+    "opencode-go/deepseek-v4.1-flash"
+   ],
+   "pred_models_rules": [
+    "opencode-go/deepseek-v4.1-flash"
+   ],
+   "agreed": {
+    "n": 76,
+    "baseline_hits": 24,
+    "rules_hits": 30,
+    "baseline_rate": 0.3158,
+    "rules_rate": 0.3947,
+    "delta": 0.0789,
+    "confusion_baseline": {
+     "A": {
+      "A": 3,
+      "B": 0,
+      "C": 0,
+      "D": 1,
+      "E": 2,
+      "F": 2,
+      "G": 0
+     },
+     "B": {
+      "A": 2,
+      "B": 1,
+      "C": 4,
+      "D": 1,
+      "E": 4,
+      "F": 1,
+      "G": 0
+     },
+     "C": {
+      "A": 0,
+      "B": 1,
+      "C": 2,
+      "D": 2,
+      "E": 0,
+      "F": 1,
+      "G": 0
+     },
+     "D": {
+      "A": 2,
+      "B": 0,
+      "C": 4,
+      "D": 1,
+      "E": 1,
+      "F": 1,
+      "G": 1
+     },
+     "E": {
+      "A": 1,
+      "B": 2,
+      "C": 5,
+      "D": 0,
+      "E": 3,
+      "F": 0,
+      "G": 2
+     },
+     "F": {
+      "A": 1,
+      "B": 0,
+      "C": 1,
+      "D": 1,
+      "E": 3,
+      "F": 9,
+      "G": 3
+     },
+     "G": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 2,
+      "E": 1,
+      "F": 0,
+      "G": 5
+     }
+    },
+    "confusion_rules": {
+     "A": {
+      "A": 8,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0,
+      "F": 0,
+      "G": 0
+     },
+     "B": {
+      "A": 2,
+      "B": 5,
+      "C": 2,
+      "D": 2,
+      "E": 1,
+      "F": 1,
+      "G": 0
+     },
+     "C": {
+      "A": 0,
+      "B": 2,
+      "C": 2,
+      "D": 1,
+      "E": 1,
+      "F": 0,
+      "G": 0
+     },
+     "D": {
+      "A": 0,
+      "B": 1,
+      "C": 1,
+      "D": 8,
+      "E": 0,
+      "F": 0,
+      "G": 0
+     },
+     "E": {
+      "A": 1,
+      "B": 2,
+      "C": 6,
+      "D": 2,
+      "E": 0,
+      "F": 0,
+      "G": 2
+     },
+     "F": {
+      "A": 6,
+      "B": 1,
+      "C": 2,
+      "D": 5,
+      "E": 0,
+      "F": 4,
+      "G": 0
+     },
+     "G": {
+      "A": 1,
+      "B": 0,
+      "C": 0,
+      "D": 2,
+      "E": 1,
+      "F": 1,
+      "G": 3
+     }
+    },
+    "pred_dist_baseline": {
+     "F": 14,
+     "D": 8,
+     "A": 9,
+     "C": 16,
+     "E": 14,
+     "B": 4,
+     "G": 11
+    },
+    "pred_dist_rules": {
+     "D": 20,
+     "C": 13,
+     "A": 18,
+     "E": 3,
+     "B": 11,
+     "F": 6,
+     "G": 5
+    }
+   },
+   "all91": {
+    "n": 91,
+    "baseline_rate": 0.3077,
+    "rules_rate": 0.3736
+   },
+   "agreed_has_diff": {
+    "n": 30,
+    "baseline_rate": 0.2,
+    "rules_rate": 0.2667
+   },
+   "agreed_no_diff": {
+    "n": 46,
+    "baseline_rate": 0.3913,
+    "rules_rate": 0.4783
+   },
+   "majority_class_agreed": [
+    "F",
+    0.2368
+   ]
+  },
+  "C1": {
+   "baseline_n": 91,
+   "rules_n": 91,
+   "incomplete": false,
+   "pred_models_baseline": [
+    "opencode-go/deepseek-v4.1-flash"
+   ],
+   "pred_models_rules": [
+    "opencode-go/deepseek-v4.1-flash"
+   ],
+   "agreed": {
+    "n": 76,
+    "baseline_hits": 32,
+    "rules_hits": 26,
+    "baseline_rate": 0.4211,
+    "rules_rate": 0.3421,
+    "delta": -0.0789,
+    "confusion_baseline": {
+     "A": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 1,
+      "F": 1,
+      "G": 1
+     },
+     "B": {
+      "A": 0,
+      "B": 5,
+      "C": 4,
+      "D": 1,
+      "E": 1,
+      "F": 1,
+      "G": 1
+     },
+     "C": {
+      "A": 1,
+      "B": 2,
+      "C": 3,
+      "D": 0,
+      "E": 0,
+      "F": 0,
+      "G": 0
+     },
+     "D": {
+      "A": 2,
+      "B": 0,
+      "C": 1,
+      "D": 5,
+      "E": 0,
+      "F": 0,
+      "G": 2
+     },
+     "E": {
+      "A": 1,
+      "B": 1,
+      "C": 3,
+      "D": 1,
+      "E": 5,
+      "F": 0,
+      "G": 2
+     },
+     "F": {
+      "A": 2,
+      "B": 1,
+      "C": 2,
+      "D": 0,
+      "E": 3,
+      "F": 8,
+      "G": 2
+     },
+     "G": {
+      "A": 0,
+      "B": 1,
+      "C": 0,
+      "D": 4,
+      "E": 1,
+      "F": 1,
+      "G": 1
+     }
+    },
+    "confusion_rules": {
+     "A": {
+      "A": 8,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0,
+      "F": 0,
+      "G": 0
+     },
+     "B": {
+      "A": 3,
+      "B": 5,
+      "C": 3,
+      "D": 1,
+      "E": 0,
+      "F": 1,
+      "G": 0
+     },
+     "C": {
+      "A": 1,
+      "B": 1,
+      "C": 2,
+      "D": 1,
+      "E": 1,
+      "F": 0,
+      "G": 0
+     },
+     "D": {
+      "A": 2,
+      "B": 3,
+      "C": 0,
+      "D": 4,
+      "E": 0,
+      "F": 0,
+      "G": 1
+     },
+     "E": {
+      "A": 1,
+      "B": 2,
+      "C": 3,
+      "D": 4,
+      "E": 1,
+      "F": 1,
+      "G": 1
+     },
+     "F": {
+      "A": 6,
+      "B": 2,
+      "C": 0,
+      "D": 3,
+      "E": 0,
+      "F": 6,
+      "G": 1
+     },
+     "G": {
+      "A": 2,
+      "B": 2,
+      "C": 0,
+      "D": 3,
+      "E": 1,
+      "F": 0,
+      "G": 0
+     }
+    },
+    "pred_dist_baseline": {
+     "F": 11,
+     "C": 13,
+     "B": 10,
+     "D": 11,
+     "A": 11,
+     "G": 9,
+     "E": 11
+    },
+    "pred_dist_rules": {
+     "F": 8,
+     "D": 16,
+     "A": 23,
+     "B": 15,
+     "E": 3,
+     "C": 8,
+     "G": 3
+    }
+   },
+   "all91": {
+    "n": 91,
+    "baseline_rate": 0.4066,
+    "rules_rate": 0.3297
+   },
+   "agreed_has_diff": {
+    "n": 30,
+    "baseline_rate": 0.4,
+    "rules_rate": 0.2333
+   },
+   "agreed_no_diff": {
+    "n": 46,
+    "baseline_rate": 0.4348,
+    "rules_rate": 0.413
+   },
+   "majority_class_agreed": [
+    "F",
+    0.2368
+   ]
+  },
+  "C2": {
+   "baseline_n": 91,
+   "rules_n": 91,
+   "incomplete": false,
+   "pred_models_baseline": [
+    "opencode-go/deepseek-v4.1-flash"
+   ],
+   "pred_models_rules": [
+    "opencode-go/deepseek-v4.1-flash"
+   ],
+   "agreed": {
+    "n": 76,
+    "baseline_hits": 33,
+    "rules_hits": 31,
+    "baseline_rate": 0.4342,
+    "rules_rate": 0.4079,
+    "delta": -0.0263,
+    "confusion_baseline": {
+     "A": {
+      "A": 5,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 1,
+      "F": 2,
+      "G": 0
+     },
+     "B": {
+      "A": 2,
+      "B": 5,
+      "C": 2,
+      "D": 2,
+      "E": 1,
+      "F": 1,
+      "G": 0
+     },
+     "C": {
+      "A": 1,
+      "B": 0,
+      "C": 2,
+      "D": 1,
+      "E": 1,
+      "F": 1,
+      "G": 0
+     },
+     "D": {
+      "A": 2,
+      "B": 2,
+      "C": 0,
+      "D": 2,
+      "E": 1,
+      "F": 1,
+      "G": 2
+     },
+     "E": {
+      "A": 1,
+      "B": 1,
+      "C": 3,
+      "D": 2,
+      "E": 4,
+      "F": 2,
+      "G": 0
+     },
+     "F": {
+      "A": 1,
+      "B": 0,
+      "C": 0,
+      "D": 1,
+      "E": 3,
+      "F": 12,
+      "G": 1
+     },
+     "G": {
+      "A": 0,
+      "B": 1,
+      "C": 0,
+      "D": 2,
+      "E": 1,
+      "F": 1,
+      "G": 3
+     }
+    },
+    "confusion_rules": {
+     "A": {
+      "A": 7,
+      "B": 1,
+      "C": 0,
+      "D": 0,
+      "E": 0,
+      "F": 0,
+      "G": 0
+     },
+     "B": {
+      "A": 4,
+      "B": 4,
+      "C": 1,
+      "D": 2,
+      "E": 1,
+      "F": 1,
+      "G": 0
+     },
+     "C": {
+      "A": 0,
+      "B": 1,
+      "C": 3,
+      "D": 1,
+      "E": 0,
+      "F": 1,
+      "G": 0
+     },
+     "D": {
+      "A": 2,
+      "B": 1,
+      "C": 1,
+      "D": 3,
+      "E": 1,
+      "F": 0,
+      "G": 2
+     },
+     "E": {
+      "A": 3,
+      "B": 1,
+      "C": 3,
+      "D": 2,
+      "E": 1,
+      "F": 2,
+      "G": 1
+     },
+     "F": {
+      "A": 2,
+      "B": 1,
+      "C": 1,
+      "D": 1,
+      "E": 1,
+      "F": 10,
+      "G": 2
+     },
+     "G": {
+      "A": 0,
+      "B": 2,
+      "C": 1,
+      "D": 2,
+      "E": 0,
+      "F": 0,
+      "G": 3
+     }
+    },
+    "pred_dist_baseline": {
+     "F": 20,
+     "A": 12,
+     "G": 6,
+     "B": 9,
+     "E": 12,
+     "D": 10,
+     "C": 7
+    },
+    "pred_dist_rules": {
+     "F": 14,
+     "B": 11,
+     "G": 8,
+     "A": 18,
+     "E": 4,
+     "C": 10,
+     "D": 11
+    }
+   },
+   "all91": {
+    "n": 91,
+    "baseline_rate": 0.4176,
+    "rules_rate": 0.3516
+   },
+   "agreed_has_diff": {
+    "n": 30,
+    "baseline_rate": 0.3667,
+    "rules_rate": 0.2333
+   },
+   "agreed_no_diff": {
+    "n": 46,
+    "baseline_rate": 0.4783,
+    "rules_rate": 0.5217
+   },
+   "majority_class_agreed": [
+    "F",
+    0.2368
+   ]
+  },
+  "C3": {
+   "baseline_n": 91,
+   "rules_n": 91,
+   "incomplete": false,
+   "pred_models_baseline": [
+    "opencode-go/deepseek-v4.1-flash"
+   ],
+   "pred_models_rules": [
+    "opencode-go/deepseek-v4.1-flash"
+   ],
+   "agreed": {
+    "n": 76,
+    "baseline_hits": 69,
+    "rules_hits": 69,
+    "baseline_rate": 0.9079,
+    "rules_rate": 0.9079,
+    "delta": 0.0,
+    "confusion_baseline": {
+     "A": {
+      "A": 8,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0,
+      "F": 0,
+      "G": 0
+     },
+     "B": {
+      "A": 0,
+      "B": 13,
+      "C": 0,
+      "D": 0,
+      "E": 0,
+      "F": 0,
+      "G": 0
+     },
+     "C": {
+      "A": 0,
+      "B": 0,
+      "C": 5,
+      "D": 1,
+      "E": 0,
+      "F": 0,
+      "G": 0
+     },
+     "D": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 10,
+      "E": 0,
+      "F": 0,
+      "G": 0
+     },
+     "E": {
+      "A": 0,
+      "B": 0,
+      "C": 1,
+      "D": 1,
+      "E": 11,
+      "F": 0,
+      "G": 0
+     },
+     "F": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 1,
+      "F": 16,
+      "G": 1
+     },
+     "G": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 1,
+      "E": 1,
+      "F": 0,
+      "G": 6
+     }
+    },
+    "confusion_rules": {
+     "A": {
+      "A": 8,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0,
+      "F": 0,
+      "G": 0
+     },
+     "B": {
+      "A": 1,
+      "B": 12,
+      "C": 0,
+      "D": 0,
+      "E": 0,
+      "F": 0,
+      "G": 0
+     },
+     "C": {
+      "A": 0,
+      "B": 0,
+      "C": 4,
+      "D": 2,
+      "E": 0,
+      "F": 0,
+      "G": 0
+     },
+     "D": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 10,
+      "E": 0,
+      "F": 0,
+      "G": 0
+     },
+     "E": {
+      "A": 0,
+      "B": 0,
+      "C": 1,
+      "D": 1,
+      "E": 11,
+      "F": 0,
+      "G": 0
+     },
+     "F": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0,
+      "F": 18,
+      "G": 0
+     },
+     "G": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 1,
+      "E": 0,
+      "F": 1,
+      "G": 6
+     }
+    },
+    "pred_dist_baseline": {
+     "F": 16,
+     "C": 6,
+     "D": 13,
+     "E": 13,
+     "G": 7,
+     "B": 13,
+     "A": 8
+    },
+    "pred_dist_rules": {
+     "F": 19,
+     "C": 5,
+     "D": 14,
+     "E": 11,
+     "G": 6,
+     "B": 12,
+     "A": 9
+    }
+   },
+   "all91": {
+    "n": 91,
+    "baseline_rate": 0.8132,
+    "rules_rate": 0.8352
+   },
+   "agreed_has_diff": {
+    "n": 30,
+    "baseline_rate": 0.8333,
+    "rules_rate": 0.8333
+   },
+   "agreed_no_diff": {
+    "n": 46,
+    "baseline_rate": 0.9565,
+    "rules_rate": 0.9565
+   },
+   "majority_class_agreed": [
+    "F",
+    0.2368
+   ]
+  }
+ }
+}

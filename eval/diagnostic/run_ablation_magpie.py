@@ -9,7 +9,11 @@ Usage:
   python3 eval/diagnostic/run_ablation_magpie.py predict C0 baseline
   python3 eval/diagnostic/run_ablation_magpie.py predict C2 rules
   python3 eval/diagnostic/run_ablation_magpie.py score
-Env: MAGPIE_GATEWAY_BASE, MAGPIE_GATEWAY_KEY (never printed or written).
+Env: MAGPIE_GATEWAY_BASE, MAGPIE_GATEWAY_KEY (never printed or written);
+     MAGPIE_MODEL (default group/tier-work) and MAGPIE_FILE_TAG name the model and output files.
+     MAGPIE_MAX_TOKENS (default 2048; the reasoning model needs 8192 or its reasoning eats the budget).
+     MAGPIE_EFFORT (optional reasoning_effort: low|medium|high).
+     Second pass: MAGPIE_MODEL=opencode-go/deepseek-v4.1-flash MAGPIE_FILE_TAG=opencode-go-deepseek-v4.1-flash
 """
 import json, os, re, sys, time, urllib.error, urllib.request
 from collections import Counter
@@ -27,7 +31,7 @@ KIND = {
     "issue_comment": "PR 对话区评论",
 }
 REQUESTED = os.environ.get("MAGPIE_MODEL", "group/tier-work")
-FILE_TAG = "magpie-tier-work"
+FILE_TAG = os.environ.get("MAGPIE_FILE_TAG", "magpie-tier-work")
 VALID = set("ABCDEFG")
 CONDS = ("C0", "C1", "C2", "C3")
 ARMS = ("baseline", "rules")
@@ -119,9 +123,11 @@ def chat(prompt):
         "model": REQUESTED,
         "temperature": 0,
         "seed": 0,
-        "max_tokens": 2048,
+        "max_tokens": int(os.environ.get("MAGPIE_MAX_TOKENS", "2048")),
         "messages": [{"role": "user", "content": prompt}],
     }
+    if os.environ.get("MAGPIE_EFFORT"):
+        payload["reasoning_effort"] = os.environ["MAGPIE_EFFORT"]
     req = urllib.request.Request(
         base + "/v1/chat/completions",
         data=json.dumps(payload).encode(),
@@ -167,15 +173,20 @@ def predict(cond, arm):
     out = out_path(cond, arm)
     done = set()
     if out.exists():
-        done = {json.loads(l)["url"] for l in out.open(encoding="utf-8") if l.strip()}
+        done = {r["url"] for r in (json.loads(l) for l in out.open(encoding="utf-8") if l.strip()) if r.get("label") in VALID}
     xs = [json.loads(l) for l in open(DATA, encoding="utf-8") if l.strip()]
     xs = [x for x in xs if x["url"] not in done]
     rules = ""
     if arm == "rules":
         rules = open(ROOT / "rules" / "v1" / "compact.txt", encoding="utf-8").read()
     failures = 0
+    if os.environ.get("MAGPIE_REVERSE"):
+        xs = xs[::-1]  # second worker on the same cell walks from the other end
     for i, x in enumerate(xs):
+        if out.exists() and x["url"] in {r["url"] for r in (json.loads(l) for l in out.open(encoding="utf-8") if l.strip()) if r.get("label") in VALID}:
+            continue  # another worker already did it
         lab = "?"
+        usage = {}
         returned = REQUESTED
         try:
             lab, returned, finish, usage = one_label(make_prompt(x, arm, cond, rules))
@@ -204,6 +215,9 @@ def predict(cond, arm):
             f.write(json.dumps({
                 "url": x["url"], "label": lab, "cond": cond, "arm": arm,
                 "model": returned, "requested_model": REQUESTED,
+                "effort": os.environ.get("MAGPIE_EFFORT") or "default",
+                "in_tokens": usage.get("prompt_tokens") if lab != "?" else None,
+                "out_tokens": usage.get("completion_tokens") if lab != "?" else None,
                 "DIAGNOSTIC": True,
             }, ensure_ascii=False) + "\n")
 

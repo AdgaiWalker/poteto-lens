@@ -28,6 +28,6 @@
 
 ## 输出
 
-- 预测：`pred_ablate_{C0|C1|C2|C3}_{baseline|rules}_magpie-tier-work.jsonl`
+- 预测：`pred_ablate_{C0|C1|C2|C3}_{baseline|rules}_<模型标签>.jsonl`；主结果标签 `opencode-go-deepseek-v4.1-flash-low`（见 `ABLATION_RESULTS.md`）
 - 汇总：`score_ablation_magpie-tier-work.json`、`ABLATION_RESULTS.md`
 - 每条预测文件带 `"DIAGNOSTIC": true`
