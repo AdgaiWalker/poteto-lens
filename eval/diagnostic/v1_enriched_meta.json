@@ -1,0 +1,11 @@
+{
+ "n": 91,
+ "agreed_n": 76,
+ "no_path": 42,
+ "no_diff": 50,
+ "no_pr_body": 0,
+ "thread_before_empty": 6,
+ "thread_before_mean": 15.43,
+ "thread_before_max": 72,
+ "note": "DIAGNOSTIC only. Contains target_body for ceiling arm; predictors must not see it except ceiling."
+}
