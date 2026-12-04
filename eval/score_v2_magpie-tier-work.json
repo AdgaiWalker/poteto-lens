@@ -1,0 +1,67 @@
+{
+ "set": "v2-official-40",
+ "gold": "labels_v2_primary.jsonl",
+ "n": 40,
+ "n_gold": 40,
+ "missing": {
+  "baseline": [],
+  "rules": []
+ },
+ "incomplete": false,
+ "unparsed": 0,
+ "requested_model": "group/tier-work",
+ "pred_models_baseline": [
+  "group/tier-work"
+ ],
+ "pred_models_rules": [
+  "group/tier-work"
+ ],
+ "rules_hits": 19,
+ "baseline_hits": 18,
+ "rules_rate": 0.475,
+ "baseline_rate": 0.45,
+ "delta": 0.025,
+ "pass": false,
+ "threshold": "rules >= 50% AND rules - baseline >= 10 percentage points, scored against annotator-1 (no independent second annotator, no kappa filter)",
+ "majority_class": [
+  "E",
+  {
+   "n": 14,
+   "d": 40,
+   "rate": 0.35
+  }
+ ],
+ "nonF": {
+  "n": 32,
+  "rules_rate": 0.5312,
+  "baseline_rate": 0.4688,
+  "rules_hits": 17,
+  "baseline_hits": 15
+ },
+ "label_dist_primary": {
+  "B": 5,
+  "F": 8,
+  "C": 6,
+  "A": 2,
+  "G": 5,
+  "E": 14
+ },
+ "pred_dist_rules": {
+  "C": 5,
+  "G": 7,
+  "F": 6,
+  "A": 6,
+  "E": 14,
+  "B": 1,
+  "D": 1
+ },
+ "pred_dist_baseline": {
+  "B": 2,
+  "C": 5,
+  "F": 6,
+  "A": 3,
+  "E": 19,
+  "G": 4,
+  "D": 1
+ }
+}

@@ -68,23 +68,39 @@
 
 ---
 
-## 规则 v2（进行中，主指标尚未跑）
+## 规则 v2（官方集已评分，主指标未通过）
 
-v1 的成绩不变，见上文。v2 是单独版本，规则在 [`rules/v2/`](rules/v2/README.md)，相对 v1 的改动见 [`rules/v2/CHANGES.md`](rules/v2/CHANGES.md)。v1 的 23 条冻结在 [`rules/v1/`](rules/v1/README.md)。
+v1 的成绩不变，见上文。v2 是单独版本，不并入 v1 分数。规则在 [`rules/v2/`](rules/v2/README.md)，相对 v1 的改动见 [`rules/v2/CHANGES.md`](rules/v2/CHANGES.md)。v1 的 23 条冻结在 [`rules/v1/`](rules/v1/README.md)。
 
-已完成：
-
-- v1 官方集错题分析：[`eval/v1_error_analysis.md`](eval/v1_error_analysis.md)
-- v2 规则 20 条，引文 48/48 逐字一致
+- v2 规则 20 条，引文 48/48 逐字一致（此前已核，未重跑）
 - 新官方集已预注册并封存：40 条，来自 reactjs 组织（主要是 react.dev），与 v1 的 91 条无重叠。协议：[holdout/v2/PROTOCOL.md](holdout/v2/PROTOCOL.md)
-- 标注者一（Grok Bot，也是 v2 规则作者）已在协议提交之后标完 40 条，见 [`eval/labels_v2_primary.jsonl`](eval/labels_v2_primary.jsonl)。没有独立的第二标注者，不宣称 κ。
+- 金标准：标注者一（Grok Bot，也是 v2 规则作者）在协议提交之后标完 40 条，见 [`eval/labels_v2_primary.jsonl`](eval/labels_v2_primary.jsonl)。**没有独立的第二标注者，不宣称 κ，也不按双标一致筛题。** 这是预先写明的限制。
+- 收题限制（协议里已写）：这批题主要是文档站、示例应用和 RFC，不是 react/react 里的编译器/运行时评审，不能把 v2 分数当成「v1 同一考试换规则重考」。
 
-未完成，因此 **不能判定 v2 通过或失败**：
+### 官方预测（2026-12-03 晚，纽约时间）
 
-- 计划用与 v1 补跑相同的 happy 本机 ollama `qwen3.8:27b` 跑基线组和规则组。2026-12-02 约 23:50 ET 起，happy 处于离线，无法调用该模型。
-- 没有改用 Grok Bot 来凑预测。标注者一在标金标准时已经读过这 40 条正文，再由同一人做「看不见正文」的预测，不是盲测，不能当成官方分数。
-- 脚本已写好，待 happy 重新上线后跑：[`eval/run_v2_ollama.py`](eval/run_v2_ollama.py)
+原始数字见 [`eval/score_v2_magpie-tier-work.json`](eval/score_v2_magpie-tier-work.json)。预测文件：[`eval/pred_v2_baseline_magpie-tier-work.jsonl`](eval/pred_v2_baseline_magpie-tier-work.jsonl)、[`eval/pred_v2_rules_magpie-tier-work.jsonl`](eval/pred_v2_rules_magpie-tier-work.jsonl)。脚本：[`eval/run_v2_magpie.py`](eval/run_v2_magpie.py)。
 
-收题限制（协议里已写）：在 react/react 上，v1 用过的 PR 之外，没有再找到正文不少于 15 字符的新评论（149 个新 PR 只有空 Approve 和短感谢）。所以官方集改到了 reactjs 组织的文档和示例仓，条数更少，和 v1 不完全同类。
+两组都用 Magpie 网关的 `group/tier-work`，同一批 40 道封存题、同一类目和提示词结构（与 `eval/run_eval.py` 的 `predict()` 相同）。预测只看到仓库、PR 标题、作者、评论类型、文件路径和 diff 片段，**看不到评论原文**。没有使用 Grok Bot 做预测。两组各 40 条，没有缺失，没有无法解析的标签。网关返回的 `model` 字段均为 `group/tier-work`。
 
-盲辨、她本人确认、团队 A/B 仍未做。12 条未来预测仍封存。
+预先写死的主指标：在全部 40 条上（金标准为标注者一），带 v2 规则的命中率 ≥ 50%，且比同一模型的基线高至少 10 个百分点。
+
+| 口径 | 带规则（实验组） | 基线（同一模型，不附规则） | 多数类常数预测（E） |
+|---|---|---|---|
+| 全部 40 条（主指标，对标注者一） | 19/40（47.5%） | 18/40（45.0%） | 14/40（35.0%） |
+| 去掉「认可/感谢」（F）后的 32 条（补充，不是过线项） | 17/32（53.1%） | 15/32（46.9%） | — |
+
+过线条件是实验组 ≥ 50%，且比基线高至少 10 个百分点。实际是 47.5% 对 45.0%，差值 +2.5 个百分点。两项都未达到。**v2 主指标未通过。**
+
+补充观察（不是过线项）：基线更常预测「风格/小修」（E，19 次，规则组 14 次，金标准也是 14 次）；规则组更常预测「范围/拒收」（A，6 次，基线 3 次）和「兼容/流程」（G，7 次，基线 4 次），几乎不预测「删减/简化」（B，1 次，基线 2 次，金标准 5 次）。这些不能用来改写本轮成绩。
+
+### 模型与偏离
+
+1. 协议原计划用与 v1 补跑相同的 happy 本机 ollama `qwen3.8:27b`。该路径在准备官方预测时不可用。2026-12-03 21:09 ET，哈啦同意改走 Linux Magpie 网关，两组都用 `group/tier-work`。这是已记录的模型更换，不是静默换模型。
+2. 调用的是网关的 OpenAI 兼容接口 `/v1/chat/completions`，temperature 0，seed 0，`max_tokens` 2048。探测时 `think: false` 仍会产生推理 token，因此正式跑分没有依赖该参数；只解析 `message.content`。部分回答上报的 `completion_tokens` 超过 2048，但仍以 `finish=stop` 结束并给出合法标签。
+3. 网关返回的模型名始终是 `group/tier-work`，没有披露实际路由到的上游模型，因此无法证明每一条都打到同一个底层模型。两组请求的模型名相同。
+4. 规则组第一次跑到 31 条成功后，连续两条请求被对端关闭（`Remote end closed connection without response`，各 3 次重试仍失败），脚本按预设停下。中断现场保留在 [`eval/pred_v2_rules_magpie-tier-work.attempt1-partial.jsonl`](eval/pred_v2_rules_magpie-tier-work.attempt1-partial.jsonl)。记录失败后，用同一模型和同一脚本补跑剩余 9 条，全部成功。官方文件的前 31 条与第一次成功结果逐条相同，没有重跑、没有换模型。
+5. 没有独立的第二标注者，主指标是对标注者一的命中率。标注者一同时是 v2 规则作者。不宣称 v2 的 κ。
+6. 没有改规则、没有改阈值、没有挑题。v1 成绩与冻结的 v1 规则未改。Grok Bot 没有充当预测模型。
+
+**v2 结论：** 预先写死的主指标 **未通过**（47.5% vs 45.0%，差 +2.5 个百分点；既未到 50%，也未高过基线 10 个百分点）。盲辨、她本人确认、团队 A/B 仍未做，不得声称已通过。12 条未来预测仍封存到窗口结束。
