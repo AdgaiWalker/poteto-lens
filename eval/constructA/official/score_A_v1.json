@@ -1,0 +1,291 @@
+{
+ "OFFICIAL": true,
+ "construct": "A",
+ "prereg_commit": "ef4c2a1",
+ "n": 71,
+ "model": "magpie/opencode-go/deepseek-v4.1-flash",
+ "via": "pi -p --thinking low",
+ "thinking": "low",
+ "temperature": "Pi CLI does not expose temperature; Magpie/provider default used",
+ "concurrency": 2,
+ "concurrency_note": "哆啦批准提到 8，但 142/142 已在并发 2 下于北京 16:48（美东 3:48 AM ET）跑完，未改并发重启；仅 1 题规则组重试",
+ "retries": [
+  {
+   "id": "offirgolan/ember-parachute#31",
+   "arm": "rules",
+   "first_raw": "归因出海",
+   "retry": 1,
+   "after": "ship",
+   "note": "first output not a label; one Pi retry"
+  }
+ ],
+ "main_analysis_3class": {
+  "n": 71,
+  "baseline_hits": 43,
+  "rules_hits": 36,
+  "baseline_rate": 0.6056,
+  "rules_rate": 0.507,
+  "delta": -0.0986,
+  "mcnemar": {
+   "rules_only_right": 4,
+   "baseline_only_right": 11,
+   "p_exact_two_sided": 0.118469
+  },
+  "majority_class": [
+   "request_changes",
+   27,
+   0.3803
+  ],
+  "binomial_vs_majority_one_sided_p": 0.019957,
+  "unparsed_baseline": [],
+  "unparsed_rules": [],
+  "confusion_baseline": {
+   "ship": {
+    "ship": 21,
+    "request_changes": 2,
+    "reject": 0,
+    "?": 0
+   },
+   "request_changes": {
+    "ship": 11,
+    "request_changes": 16,
+    "reject": 0,
+    "?": 0
+   },
+   "reject": {
+    "ship": 8,
+    "request_changes": 7,
+    "reject": 6,
+    "?": 0
+   }
+  },
+  "confusion_rules": {
+   "ship": {
+    "ship": 15,
+    "request_changes": 7,
+    "reject": 1,
+    "?": 0
+   },
+   "request_changes": {
+    "ship": 10,
+    "request_changes": 14,
+    "reject": 3,
+    "?": 0
+   },
+   "reject": {
+    "ship": 5,
+    "request_changes": 9,
+    "reject": 7,
+    "?": 0
+   }
+  },
+  "pred_dist_baseline": {
+   "ship": 40,
+   "request_changes": 25,
+   "reject": 6
+  },
+  "pred_dist_rules": {
+   "reject": 11,
+   "ship": 30,
+   "request_changes": 30
+  },
+  "pass_rule1_rules_ge_55": false,
+  "pass_rule2_delta_ge_10pt": false,
+  "pass_rule3_mcnemar_p_lt_05": false
+ },
+ "secondary_4class": {
+  "n": 71,
+  "baseline_hits": 41,
+  "rules_hits": 33,
+  "baseline_rate": 0.5775,
+  "rules_rate": 0.4648,
+  "delta": -0.1127,
+  "mcnemar": {
+   "rules_only_right": 5,
+   "baseline_only_right": 13,
+   "p_exact_two_sided": 0.096252
+  },
+  "majority_class": [
+   "request_changes",
+   23,
+   0.3239
+  ],
+  "binomial_vs_majority_one_sided_p": 0.009254,
+  "unparsed_baseline": [],
+  "unparsed_rules": [],
+  "confusion_baseline": {
+   "ship": {
+    "ship": 21,
+    "request_changes": 1,
+    "reject": 0,
+    "ask_evidence": 1,
+    "?": 0
+   },
+   "request_changes": {
+    "ship": 10,
+    "request_changes": 12,
+    "reject": 0,
+    "ask_evidence": 1,
+    "?": 0
+   },
+   "reject": {
+    "ship": 8,
+    "request_changes": 6,
+    "reject": 6,
+    "ask_evidence": 1,
+    "?": 0
+   },
+   "ask_evidence": {
+    "ship": 1,
+    "request_changes": 1,
+    "reject": 0,
+    "ask_evidence": 2,
+    "?": 0
+   }
+  },
+  "confusion_rules": {
+   "ship": {
+    "ship": 15,
+    "request_changes": 5,
+    "reject": 1,
+    "ask_evidence": 2,
+    "?": 0
+   },
+   "request_changes": {
+    "ship": 9,
+    "request_changes": 8,
+    "reject": 3,
+    "ask_evidence": 3,
+    "?": 0
+   },
+   "reject": {
+    "ship": 5,
+    "request_changes": 6,
+    "reject": 7,
+    "ask_evidence": 3,
+    "?": 0
+   },
+   "ask_evidence": {
+    "ship": 1,
+    "request_changes": 0,
+    "reject": 0,
+    "ask_evidence": 3,
+    "?": 0
+   }
+  },
+  "pred_dist_baseline": {
+   "ship": 40,
+   "request_changes": 20,
+   "reject": 6,
+   "ask_evidence": 5
+  },
+  "pred_dist_rules": {
+   "reject": 11,
+   "ship": 30,
+   "ask_evidence": 11,
+   "request_changes": 19
+  },
+  "pass_rule1_rules_ge_55": false,
+  "pass_rule2_delta_ge_10pt": false,
+  "pass_rule3_mcnemar_p_lt_05": false
+ },
+ "slices_3class": {
+  "era": {
+   "2019-2022": {
+    "n": 7,
+    "baseline_hits": 2,
+    "rules_hits": 2,
+    "baseline_rate": 0.2857,
+    "rules_rate": 0.2857,
+    "delta": 0.0,
+    "mcnemar_p": 1.0,
+    "rules_only_right": 0,
+    "baseline_only_right": 0
+   },
+   "<=2018": {
+    "n": 28,
+    "baseline_hits": 17,
+    "rules_hits": 14,
+    "baseline_rate": 0.6071,
+    "rules_rate": 0.5,
+    "delta": -0.1071,
+    "mcnemar_p": 0.375,
+    "rules_only_right": 1,
+    "baseline_only_right": 4
+   },
+   ">=2023": {
+    "n": 36,
+    "baseline_hits": 24,
+    "rules_hits": 20,
+    "baseline_rate": 0.6667,
+    "rules_rate": 0.5556,
+    "delta": -0.1111,
+    "mcnemar_p": 0.3438,
+    "rules_only_right": 3,
+    "baseline_only_right": 7
+   }
+  },
+  "repo_bucket": {
+   "ember-era": {
+    "n": 28,
+    "baseline_hits": 17,
+    "rules_hits": 14,
+    "baseline_rate": 0.6071,
+    "rules_rate": 0.5,
+    "delta": -0.1071,
+    "mcnemar_p": 0.375,
+    "rules_only_right": 1,
+    "baseline_only_right": 4
+   },
+   "other": {
+    "n": 6,
+    "baseline_hits": 1,
+    "rules_hits": 1,
+    "baseline_rate": 0.1667,
+    "rules_rate": 0.1667,
+    "delta": 0.0,
+    "mcnemar_p": 1.0,
+    "rules_only_right": 0,
+    "baseline_only_right": 0
+   },
+   "react/react": {
+    "n": 37,
+    "baseline_hits": 25,
+    "rules_hits": 21,
+    "baseline_rate": 0.6757,
+    "rules_rate": 0.5676,
+    "delta": -0.1081,
+    "mcnemar_p": 0.3438,
+    "rules_only_right": 3,
+    "baseline_only_right": 7
+   }
+  },
+  "diff": {
+   "has_diff": {
+    "n": 54,
+    "baseline_hits": 31,
+    "rules_hits": 30,
+    "baseline_rate": 0.5741,
+    "rules_rate": 0.5556,
+    "delta": -0.0185,
+    "mcnemar_p": 1.0,
+    "rules_only_right": 4,
+    "baseline_only_right": 5
+   },
+   "no_diff": {
+    "n": 17,
+    "baseline_hits": 12,
+    "rules_hits": 6,
+    "baseline_rate": 0.7059,
+    "rules_rate": 0.3529,
+    "delta": -0.3529,
+    "mcnemar_p": 0.0312,
+    "rules_only_right": 0,
+    "baseline_only_right": 6
+   }
+  }
+ },
+ "official_pass": false,
+ "items_sha256": "4369b2bbac43d84e37d7f37e22549ce8eb69ea5be15fcc8142b41a042b422ad9",
+ "gold_sha256": "abda8dd860e8f9fca7e4cc14eca89fecf9750c9f2a76ee43b17f37b1674767e6"
+}
