@@ -1,0 +1,2434 @@
+[
+{
+"repo": "DockYard/ember-composable-helpers",
+"pr": 182,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2016-07-08T02:50:26Z",
+"first_kind": "merged"
+},
+{
+"repo": "DockYard/ember-composable-helpers",
+"pr": 207,
+"label": "request_changes",
+"rule": "commented_then_author_pushed",
+"first_t": "2016-08-15T18:25:57Z",
+"first_kind": "comment"
+},
+{
+"repo": "DockYard/ember-composable-helpers",
+"pr": 211,
+"label": "request_changes",
+"rule": "commented_then_author_pushed",
+"first_t": "2016-08-20T06:16:17Z",
+"first_kind": "inline"
+},
+{
+"repo": "DockYard/ember-composable-helpers",
+"pr": 227,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2016-09-17T23:32:51Z",
+"first_kind": "comment"
+},
+{
+"repo": "DockYard/ember-composable-helpers",
+"pr": 246,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2017-01-09T20:23:18Z",
+"first_kind": "merged"
+},
+{
+"repo": "DockYard/ember-composable-helpers",
+"pr": 248,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2017-01-09T20:22:12Z",
+"first_kind": "merged"
+},
+{
+"repo": "DockYard/ember-composable-helpers",
+"pr": 279,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2017-08-22T17:34:57Z",
+"first_kind": "comment"
+},
+{
+"repo": "DockYard/ember-composable-helpers",
+"pr": 302,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2018-09-05T20:14:15Z",
+"first_kind": "comment"
+},
+{
+"repo": "DockYard/ember-in-viewport",
+"pr": 103,
+"label": "ask_evidence",
+"rule": "evidence_request_text",
+"first_t": "2017-06-13T18:22:52Z",
+"first_kind": "comment"
+},
+{
+"repo": "DockYard/ember-in-viewport",
+"pr": 74,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2016-07-26T23:47:26Z",
+"first_kind": "comment"
+},
+{
+"repo": "DockYard/ember-in-viewport",
+"pr": 97,
+"label": "request_changes",
+"rule": "commented_then_author_pushed",
+"first_t": "2016-12-13T19:24:18Z",
+"first_kind": "comment"
+},
+{
+"repo": "DockYard/ember-route-action-helper",
+"pr": 37,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2016-09-09T18:00:27Z",
+"first_kind": "inline"
+},
+{
+"repo": "DockYard/ember-route-action-helper",
+"pr": 88,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2019-03-08T02:55:39Z",
+"first_kind": "merged"
+},
+{
+"repo": "DockYard/ember-service-worker",
+"pr": 21,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2016-06-30T07:58:25Z",
+"first_kind": "comment"
+},
+{
+"repo": "Netflix/pollyjs",
+"pr": 296,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2020-01-23T16:49:08Z",
+"first_kind": "review"
+},
+{
+"repo": "adopted-ember-addons/ember-changeset",
+"pr": 117,
+"label": "request_changes",
+"rule": "review_changes_requested",
+"first_t": "2016-09-24T00:22:27Z",
+"first_kind": "review"
+},
+{
+"repo": "adopted-ember-addons/ember-changeset",
+"pr": 135,
+"label": "request_changes",
+"rule": "review_changes_requested",
+"first_t": "2016-11-29T18:22:40Z",
+"first_kind": "inline"
+},
+{
+"repo": "adopted-ember-addons/ember-changeset",
+"pr": 148,
+"label": "request_changes",
+"rule": "review_changes_requested",
+"first_t": "2017-02-21T06:36:59Z",
+"first_kind": "inline"
+},
+{
+"repo": "adopted-ember-addons/ember-changeset",
+"pr": 152,
+"label": "request_changes",
+"rule": "review_changes_requested",
+"first_t": "2017-03-19T06:03:35Z",
+"first_kind": "inline"
+},
+{
+"repo": "adopted-ember-addons/ember-changeset",
+"pr": 157,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2017-03-19T02:46:58Z",
+"first_kind": "comment"
+},
+{
+"repo": "adopted-ember-addons/ember-changeset",
+"pr": 158,
+"label": "reject",
+"rule": "closed_unmerged_by_her",
+"first_t": "2017-03-18T23:57:05Z",
+"first_kind": "comment"
+},
+{
+"repo": "adopted-ember-addons/ember-changeset",
+"pr": 179,
+"label": "request_changes",
+"rule": "review_changes_requested",
+"first_t": "2017-05-14T22:17:07Z",
+"first_kind": "inline"
+},
+{
+"repo": "adopted-ember-addons/ember-changeset",
+"pr": 192,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2017-07-26T23:39:52Z",
+"first_kind": "comment"
+},
+{
+"repo": "adopted-ember-addons/ember-changeset",
+"pr": 43,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2016-07-02T06:47:07Z",
+"first_kind": "comment"
+},
+{
+"repo": "adopted-ember-addons/ember-changeset",
+"pr": 52,
+"label": "request_changes",
+"rule": "commented_then_author_pushed",
+"first_t": "2016-07-06T17:52:39Z",
+"first_kind": "inline"
+},
+{
+"repo": "adopted-ember-addons/ember-changeset",
+"pr": 55,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2016-07-07T20:39:44Z",
+"first_kind": "comment"
+},
+{
+"repo": "adopted-ember-addons/ember-changeset",
+"pr": 74,
+"label": "request_changes",
+"rule": "commented_then_author_pushed",
+"first_t": "2016-07-19T14:24:31Z",
+"first_kind": "comment"
+},
+{
+"repo": "adopted-ember-addons/ember-changeset",
+"pr": 87,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2016-08-06T22:16:56Z",
+"first_kind": "comment"
+},
+{
+"repo": "adopted-ember-addons/ember-changeset-validations",
+"pr": 100,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2016-10-10T21:48:52Z",
+"first_kind": "comment"
+},
+{
+"repo": "adopted-ember-addons/ember-changeset-validations",
+"pr": 103,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2016-10-18T20:35:52Z",
+"first_kind": "comment"
+},
+{
+"repo": "adopted-ember-addons/ember-changeset-validations",
+"pr": 113,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2017-01-12T01:31:13Z",
+"first_kind": "comment"
+},
+{
+"repo": "adopted-ember-addons/ember-changeset-validations",
+"pr": 118,
+"label": "request_changes",
+"rule": "commented_then_author_pushed",
+"first_t": "2017-01-21T01:00:45Z",
+"first_kind": "review"
+},
+{
+"repo": "adopted-ember-addons/ember-changeset-validations",
+"pr": 128,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2017-03-19T05:23:22Z",
+"first_kind": "comment"
+},
+{
+"repo": "adopted-ember-addons/ember-changeset-validations",
+"pr": 13,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2016-06-12T01:20:37Z",
+"first_kind": "comment"
+},
+{
+"repo": "adopted-ember-addons/ember-changeset-validations",
+"pr": 140,
+"label": "request_changes",
+"rule": "commented_then_author_pushed",
+"first_t": "2017-05-14T22:39:01Z",
+"first_kind": "comment"
+},
+{
+"repo": "adopted-ember-addons/ember-changeset-validations",
+"pr": 142,
+"label": "request_changes",
+"rule": "review_changes_requested",
+"first_t": "2017-05-05T23:39:57Z",
+"first_kind": "inline"
+},
+{
+"repo": "adopted-ember-addons/ember-changeset-validations",
+"pr": 148,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2017-06-05T17:04:11Z",
+"first_kind": "comment"
+},
+{
+"repo": "adopted-ember-addons/ember-changeset-validations",
+"pr": 16,
+"label": "request_changes",
+"rule": "commented_then_author_pushed",
+"first_t": "2016-06-13T18:53:14Z",
+"first_kind": "inline"
+},
+{
+"repo": "adopted-ember-addons/ember-changeset-validations",
+"pr": 43,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2016-07-06T18:01:15Z",
+"first_kind": "comment"
+},
+{
+"repo": "adopted-ember-addons/ember-changeset-validations",
+"pr": 56,
+"label": "ask_evidence",
+"rule": "evidence_request_text",
+"first_t": "2016-07-20T06:19:53Z",
+"first_kind": "inline"
+},
+{
+"repo": "adopted-ember-addons/ember-changeset-validations",
+"pr": 57,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2016-07-22T16:31:37Z",
+"first_kind": "comment"
+},
+{
+"repo": "adopted-ember-addons/ember-changeset-validations",
+"pr": 81,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2016-08-18T01:11:50Z",
+"first_kind": "comment"
+},
+{
+"repo": "adopted-ember-addons/ember-changeset-validations",
+"pr": 84,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2016-08-19T17:21:59Z",
+"first_kind": "comment"
+},
+{
+"repo": "adopted-ember-addons/ember-changeset-validations",
+"pr": 92,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2016-08-22T00:25:39Z",
+"first_kind": "comment"
+},
+{
+"repo": "adopted-ember-addons/ember-changeset-validations",
+"pr": 98,
+"label": "request_changes",
+"rule": "review_changes_requested",
+"first_t": "2016-09-21T16:02:27Z",
+"first_kind": "inline"
+},
+{
+"repo": "adopted-ember-addons/ember-cli-flash",
+"pr": 165,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2016-06-16T02:26:23Z",
+"first_kind": "comment"
+},
+{
+"repo": "adopted-ember-addons/ember-cli-flash",
+"pr": 209,
+"label": "request_changes",
+"rule": "commented_then_author_pushed",
+"first_t": "2016-10-06T00:07:34Z",
+"first_kind": "inline"
+},
+{
+"repo": "adopted-ember-addons/ember-cli-flash",
+"pr": 258,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2018-01-06T21:08:27Z",
+"first_kind": "merged"
+},
+{
+"repo": "adopted-ember-addons/ember-metrics",
+"pr": 115,
+"label": "reject",
+"rule": "closed_unmerged_by_her",
+"first_t": "2017-03-08T19:19:12Z",
+"first_kind": "comment"
+},
+{
+"repo": "adopted-ember-addons/ember-metrics",
+"pr": 118,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2017-01-13T19:42:29Z",
+"first_kind": "comment"
+},
+{
+"repo": "adopted-ember-addons/ember-metrics",
+"pr": 119,
+"label": "reject",
+"rule": "closed_unmerged_by_her",
+"first_t": "2017-01-13T19:42:08Z",
+"first_kind": "review"
+},
+{
+"repo": "adopted-ember-addons/ember-metrics",
+"pr": 125,
+"label": "reject",
+"rule": "closed_unmerged_by_her",
+"first_t": "2017-03-29T23:19:49Z",
+"first_kind": "comment"
+},
+{
+"repo": "adopted-ember-addons/ember-metrics",
+"pr": 126,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2017-02-21T19:15:52Z",
+"first_kind": "comment"
+},
+{
+"repo": "adopted-ember-addons/ember-metrics",
+"pr": 128,
+"label": "ask_evidence",
+"rule": "evidence_request_text",
+"first_t": "2017-03-08T19:17:27Z",
+"first_kind": "comment"
+},
+{
+"repo": "adopted-ember-addons/ember-metrics",
+"pr": 151,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2017-06-30T02:47:02Z",
+"first_kind": "comment"
+},
+{
+"repo": "adopted-ember-addons/ember-metrics",
+"pr": 164,
+"label": "ask_evidence",
+"rule": "evidence_request_text",
+"first_t": "2017-07-13T18:05:20Z",
+"first_kind": "comment"
+},
+{
+"repo": "adopted-ember-addons/ember-metrics",
+"pr": 165,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2017-07-13T23:26:55Z",
+"first_kind": "merged"
+},
+{
+"repo": "adopted-ember-addons/ember-metrics",
+"pr": 172,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2017-09-08T00:38:40Z",
+"first_kind": "comment"
+},
+{
+"repo": "adopted-ember-addons/ember-metrics",
+"pr": 183,
+"label": "reject",
+"rule": "closed_unmerged_by_her",
+"first_t": "2018-02-08T22:28:44Z",
+"first_kind": "comment"
+},
+{
+"repo": "adopted-ember-addons/ember-metrics",
+"pr": 190,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2018-02-08T22:27:26Z",
+"first_kind": "comment"
+},
+{
+"repo": "adopted-ember-addons/ember-metrics",
+"pr": 221,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2019-03-19T01:39:32Z",
+"first_kind": "merged"
+},
+{
+"repo": "adopted-ember-addons/ember-metrics",
+"pr": 93,
+"label": "reject",
+"rule": "closed_unmerged_by_her",
+"first_t": "2016-09-13T07:15:29Z",
+"first_kind": "comment"
+},
+{
+"repo": "bluesky-social/social-app",
+"pr": 5898,
+"label": "request_changes",
+"rule": "commented_then_author_pushed",
+"first_t": "2024-10-29T18:40:32Z",
+"first_kind": "comment"
+},
+{
+"repo": "cursor/plugins",
+"pr": 113,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2026-06-06T07:13:05Z",
+"first_kind": "comment"
+},
+{
+"repo": "cursor/plugins",
+"pr": 1312,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2026-11-21T07:54:42Z",
+"first_kind": "review"
+},
+{
+"repo": "cursor/plugins",
+"pr": 1313,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2026-11-21T07:54:48Z",
+"first_kind": "review"
+},
+{
+"repo": "cursor/plugins",
+"pr": 1314,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2026-11-21T07:54:53Z",
+"first_kind": "review"
+},
+{
+"repo": "cursor/plugins",
+"pr": 462,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2026-09-30T00:13:21Z",
+"first_kind": "review"
+},
+{
+"repo": "cursor/plugins",
+"pr": 486,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2026-10-12T05:04:28Z",
+"first_kind": "merged"
+},
+{
+"repo": "cursor/plugins",
+"pr": 94,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2026-05-28T06:02:08Z",
+"first_kind": "review"
+},
+{
+"repo": "meta/relay",
+"pr": 3402,
+"label": "request_changes",
+"rule": "review_changes_requested",
+"first_t": "2021-03-12T15:00:43Z",
+"first_kind": "review"
+},
+{
+"repo": "meta/relay",
+"pr": 3408,
+"label": "request_changes",
+"rule": "commented_then_author_pushed",
+"first_t": "2021-03-16T14:05:15Z",
+"first_kind": "review"
+},
+{
+"repo": "meta/relay",
+"pr": 3521,
+"label": "request_changes",
+"rule": "review_changes_requested",
+"first_t": "2021-06-22T18:51:07Z",
+"first_kind": "review"
+},
+{
+"repo": "meta/relay",
+"pr": 3523,
+"label": "request_changes",
+"rule": "review_changes_requested",
+"first_t": "2021-06-22T18:46:14Z",
+"first_kind": "inline"
+},
+{
+"repo": "offirgolan/ember-parachute",
+"pr": 31,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2017-08-02T21:25:35Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 20449,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2020-12-13T17:44:13Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 25143,
+"label": "request_changes",
+"rule": "commented_then_author_pushed",
+"first_t": "2022-08-29T22:51:37Z",
+"first_kind": "inline"
+},
+{
+"repo": "react/react",
+"pr": 25259,
+"label": "request_changes",
+"rule": "commented_then_author_pushed",
+"first_t": "2022-09-14T15:16:52Z",
+"first_kind": "comment"
+},
+{
+"repo": "react/react",
+"pr": 25442,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2022-10-06T21:05:59Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 25465,
+"label": "request_changes",
+"rule": "commented_then_author_pushed",
+"first_t": "2022-10-14T19:57:47Z",
+"first_kind": "inline"
+},
+{
+"repo": "react/react",
+"pr": 25498,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2022-10-17T14:39:36Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 25831,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2022-12-06T20:47:18Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 25866,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2022-12-13T15:29:27Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 25973,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2023-01-09T21:27:47Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 25976,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2023-01-10T15:00:34Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 25977,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2023-01-10T15:01:47Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 26096,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2023-02-02T20:19:02Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 26152,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2023-02-10T21:18:48Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 26204,
+"label": "request_changes",
+"rule": "commented_then_author_pushed",
+"first_t": "2023-02-20T17:32:47Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 26448,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2023-03-21T15:23:41Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 27142,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2023-07-24T15:13:33Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 27187,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2023-08-17T16:09:16Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 27257,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2023-08-21T23:44:08Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 27259,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2023-08-22T14:41:02Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 27264,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2023-08-22T14:38:10Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 27450,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2023-10-25T15:35:26Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 27709,
+"label": "request_changes",
+"rule": "commented_then_author_pushed",
+"first_t": "2023-11-15T15:40:20Z",
+"first_kind": "inline"
+},
+{
+"repo": "react/react",
+"pr": 28540,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-03-11T18:04:16Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 28721,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-06-21T16:16:23Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 28801,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-04-09T21:00:29Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 28831,
+"label": "request_changes",
+"rule": "commented_then_author_pushed",
+"first_t": "2024-04-12T16:23:15Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 28963,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-05-03T18:00:12Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 29014,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-05-07T13:12:24Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 29070,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-05-15T18:40:35Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 29072,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-05-15T21:02:01Z",
+"first_kind": "comment"
+},
+{
+"repo": "react/react",
+"pr": 29074,
+"label": "reject",
+"rule": "closed_unmerged_by_her",
+"first_t": "2024-05-20T15:56:06Z",
+"first_kind": "comment"
+},
+{
+"repo": "react/react",
+"pr": 29076,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-05-15T21:01:09Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 29085,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-05-16T05:17:11Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 29086,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-05-16T00:40:47Z",
+"first_kind": "comment"
+},
+{
+"repo": "react/react",
+"pr": 29094,
+"label": "reject",
+"rule": "closed_unmerged_by_her",
+"first_t": "2024-05-16T16:37:11Z",
+"first_kind": "comment"
+},
+{
+"repo": "react/react",
+"pr": 29095,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-05-16T16:29:38Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 29096,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-05-16T12:11:40Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 29104,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-05-16T16:27:29Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 29133,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-05-17T19:26:59Z",
+"first_kind": "comment"
+},
+{
+"repo": "react/react",
+"pr": 29141,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-05-17T17:54:20Z",
+"first_kind": "inline"
+},
+{
+"repo": "react/react",
+"pr": 29142,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-05-17T18:34:47Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 29143,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-05-17T21:08:41Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 29167,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-05-20T15:55:32Z",
+"first_kind": "comment"
+},
+{
+"repo": "react/react",
+"pr": 29210,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-08-22T20:42:01Z",
+"first_kind": "inline"
+},
+{
+"repo": "react/react",
+"pr": 29656,
+"label": "request_changes",
+"rule": "commented_then_author_pushed",
+"first_t": "2024-05-31T00:23:12Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 29742,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-06-03T22:00:25Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 29780,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-06-07T15:31:44Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 29787,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-06-06T17:59:05Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 29819,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-06-09T05:31:46Z",
+"first_kind": "inline"
+},
+{
+"repo": "react/react",
+"pr": 29834,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-06-10T16:44:25Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 29889,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-06-13T18:00:29Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 29957,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-06-20T16:01:26Z",
+"first_kind": "comment"
+},
+{
+"repo": "react/react",
+"pr": 30116,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-07-08T16:32:34Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 30117,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-07-08T16:33:11Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 30118,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-07-08T16:39:07Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 30149,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-06-30T23:06:17Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 30303,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-07-10T14:30:40Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 30318,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-07-11T17:44:25Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 30328,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-07-16T18:15:11Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 30329,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-07-16T18:15:31Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 30330,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-07-16T18:16:33Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 30331,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-07-16T18:18:12Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 30332,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-07-16T18:19:08Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 30335,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-07-15T21:19:07Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 30336,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-07-15T21:19:32Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 30341,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-07-15T21:19:50Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 30342,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-07-15T21:21:01Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 30344,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-07-16T18:19:26Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 30345,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-07-16T23:51:02Z",
+"first_kind": "comment"
+},
+{
+"repo": "react/react",
+"pr": 30386,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-07-18T20:15:27Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 30389,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-07-18T20:17:59Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 30421,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-07-22T22:45:00Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 30422,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-07-22T21:52:43Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 30425,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-07-25T21:39:22Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 30432,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-07-23T22:07:31Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 30456,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-07-25T15:18:15Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 30457,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-07-25T17:27:24Z",
+"first_kind": "inline"
+},
+{
+"repo": "react/react",
+"pr": 30475,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-07-26T16:43:45Z",
+"first_kind": "comment"
+},
+{
+"repo": "react/react",
+"pr": 30609,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-08-06T18:42:52Z",
+"first_kind": "comment"
+},
+{
+"repo": "react/react",
+"pr": 30651,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-08-09T17:06:17Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 30700,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-08-14T21:34:13Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 30726,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-08-16T22:17:17Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 30791,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-08-22T18:18:57Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 30823,
+"label": "reject",
+"rule": "closed_unmerged_by_her",
+"first_t": "2024-09-26T15:04:20Z",
+"first_kind": "comment"
+},
+{
+"repo": "react/react",
+"pr": 31022,
+"label": "reject",
+"rule": "closed_unmerged_by_her",
+"first_t": "2024-09-26T13:39:22Z",
+"first_kind": "comment"
+},
+{
+"repo": "react/react",
+"pr": 31064,
+"label": "reject",
+"rule": "closed_unmerged_by_her",
+"first_t": "2024-09-26T13:37:23Z",
+"first_kind": "comment"
+},
+{
+"repo": "react/react",
+"pr": 31067,
+"label": "reject",
+"rule": "closed_unmerged_by_her",
+"first_t": "2024-09-26T13:37:09Z",
+"first_kind": "comment"
+},
+{
+"repo": "react/react",
+"pr": 31069,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-09-26T13:34:05Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 31076,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-09-26T15:47:09Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 31159,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-10-09T17:07:25Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 31176,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-10-10T16:13:34Z",
+"first_kind": "inline"
+},
+{
+"repo": "react/react",
+"pr": 31181,
+"label": "reject",
+"rule": "closed_unmerged_by_her",
+"first_t": "2024-10-11T16:02:31Z",
+"first_kind": "comment"
+},
+{
+"repo": "react/react",
+"pr": 31271,
+"label": "reject",
+"rule": "closed_unmerged_by_her",
+"first_t": "2024-10-16T19:40:46Z",
+"first_kind": "comment"
+},
+{
+"repo": "react/react",
+"pr": 31280,
+"label": "reject",
+"rule": "closed_unmerged_by_her",
+"first_t": "2024-10-17T20:09:42Z",
+"first_kind": "comment"
+},
+{
+"repo": "react/react",
+"pr": 31326,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-10-22T23:49:06Z",
+"first_kind": "comment"
+},
+{
+"repo": "react/react",
+"pr": 31336,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-10-24T17:29:42Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 31386,
+"label": "request_changes",
+"rule": "commented_then_author_pushed",
+"first_t": "2024-11-07T20:22:59Z",
+"first_kind": "inline"
+},
+{
+"repo": "react/react",
+"pr": 31419,
+"label": "reject",
+"rule": "closed_unmerged_by_her",
+"first_t": "2024-11-07T20:51:12Z",
+"first_kind": "comment"
+},
+{
+"repo": "react/react",
+"pr": 31432,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-11-05T21:03:31Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 31437,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-11-06T14:40:33Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 31450,
+"label": "reject",
+"rule": "closed_unmerged_by_her",
+"first_t": "2024-11-07T20:38:05Z",
+"first_kind": "comment"
+},
+{
+"repo": "react/react",
+"pr": 31541,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-11-14T16:45:52Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 31542,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-11-14T16:46:00Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 31546,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-11-15T00:44:04Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 31629,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-11-25T04:32:05Z",
+"first_kind": "comment"
+},
+{
+"repo": "react/react",
+"pr": 31758,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-12-13T16:18:04Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 31850,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-12-19T05:16:45Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 31871,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-12-20T16:47:29Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 31904,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-12-24T20:36:09Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 31985,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-01-06T22:45:09Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 32012,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-01-07T19:38:29Z",
+"first_kind": "inline"
+},
+{
+"repo": "react/react",
+"pr": 32023,
+"label": "reject",
+"rule": "closed_unmerged_by_her",
+"first_t": "2025-01-09T16:25:51Z",
+"first_kind": "comment"
+},
+{
+"repo": "react/react",
+"pr": 32045,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-01-13T18:03:13Z",
+"first_kind": "comment"
+},
+{
+"repo": "react/react",
+"pr": 32054,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-01-13T17:53:40Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 32110,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-01-17T15:17:23Z",
+"first_kind": "comment"
+},
+{
+"repo": "react/react",
+"pr": 32120,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-01-18T22:40:38Z",
+"first_kind": "comment"
+},
+{
+"repo": "react/react",
+"pr": 32219,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-01-24T20:24:34Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 32237,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-01-27T17:20:24Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 32238,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-01-27T19:07:58Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 32276,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-01-31T06:45:30Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 32277,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-01-31T06:44:00Z",
+"first_kind": "comment"
+},
+{
+"repo": "react/react",
+"pr": 32279,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-01-31T06:44:32Z",
+"first_kind": "inline"
+},
+{
+"repo": "react/react",
+"pr": 32283,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-02-03T17:07:24Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 32324,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-02-07T20:47:56Z",
+"first_kind": "comment"
+},
+{
+"repo": "react/react",
+"pr": 32334,
+"label": "reject",
+"rule": "closed_unmerged_by_her",
+"first_t": "2025-02-10T19:09:13Z",
+"first_kind": "comment"
+},
+{
+"repo": "react/react",
+"pr": 32397,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-02-16T21:19:08Z",
+"first_kind": "inline"
+},
+{
+"repo": "react/react",
+"pr": 32398,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-02-16T21:14:39Z",
+"first_kind": "comment"
+},
+{
+"repo": "react/react",
+"pr": 32417,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-02-19T20:03:47Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 32419,
+"label": "reject",
+"rule": "closed_unmerged_by_her",
+"first_t": "2025-02-18T21:49:43Z",
+"first_kind": "comment"
+},
+{
+"repo": "react/react",
+"pr": 32428,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-02-20T01:41:11Z",
+"first_kind": "inline"
+},
+{
+"repo": "react/react",
+"pr": 32570,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-03-13T15:30:01Z",
+"first_kind": "comment"
+},
+{
+"repo": "react/react",
+"pr": 32598,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-03-13T21:38:24Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 32621,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-03-15T19:11:55Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 32647,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-03-17T16:35:52Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 32666,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-03-19T18:57:58Z",
+"first_kind": "comment"
+},
+{
+"repo": "react/react",
+"pr": 32683,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-03-19T22:33:01Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 32758,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-03-26T18:18:46Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 32781,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-03-28T20:18:14Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 32840,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-04-09T16:54:04Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 33026,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-04-25T18:12:34Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 33095,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-05-02T16:20:19Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 33096,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-05-02T18:39:07Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 33104,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-05-02T19:47:33Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 33106,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-05-02T20:48:36Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 33182,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-05-15T14:38:22Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 33199,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-05-14T15:11:53Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 33214,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-05-15T15:50:39Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 33305,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-05-23T19:26:37Z",
+"first_kind": "inline"
+},
+{
+"repo": "react/react",
+"pr": 33582,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-06-23T13:16:33Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 33647,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-08-06T15:53:27Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 33746,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-07-09T20:35:11Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 33747,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-07-09T20:35:46Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 33748,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-07-09T19:25:27Z",
+"first_kind": "inline"
+},
+{
+"repo": "react/react",
+"pr": 33750,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-07-09T20:36:18Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 33796,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-07-16T16:40:15Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 34000,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-07-29T14:37:52Z",
+"first_kind": "inline"
+},
+{
+"repo": "react/react",
+"pr": 34003,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-07-29T14:41:41Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 34004,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-07-29T14:43:03Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 34005,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-07-29T14:46:14Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 34006,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-07-29T14:45:01Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 34024,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-07-29T14:47:46Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 34025,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-07-29T14:52:23Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 34026,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-07-29T14:55:30Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 34027,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-07-29T14:27:14Z",
+"first_kind": "inline"
+},
+{
+"repo": "react/react",
+"pr": 34044,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-07-29T19:24:30Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 34049,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-08-01T18:45:26Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 34102,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-08-04T18:35:58Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 34243,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-08-20T21:06:29Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 34276,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-08-27T15:55:28Z",
+"first_kind": "inline"
+},
+{
+"repo": "react/react",
+"pr": 34329,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-08-28T22:28:56Z",
+"first_kind": "comment"
+},
+{
+"repo": "react/react",
+"pr": 34406,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-09-06T16:04:44Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 34420,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-09-08T17:47:07Z",
+"first_kind": "inline"
+},
+{
+"repo": "react/react",
+"pr": 34424,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-09-09T18:32:58Z",
+"first_kind": "inline"
+},
+{
+"repo": "react/react",
+"pr": 34528,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-09-22T15:43:24Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 34550,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-09-22T15:45:01Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 34555,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-09-22T21:29:21Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 34673,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-10-01T22:55:39Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 34714,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-10-03T15:44:46Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 34715,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-10-03T16:02:09Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 34717,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-10-03T16:57:48Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 34847,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-10-15T15:41:14Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 34882,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-10-16T19:49:17Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 34951,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-10-22T18:05:12Z",
+"first_kind": "comment"
+},
+{
+"repo": "react/react",
+"pr": 34963,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-10-23T17:29:13Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 35002,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-10-28T16:20:09Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 35140,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-11-14T20:01:50Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 35148,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-11-17T17:08:33Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 35258,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-12-04T20:06:19Z",
+"first_kind": "comment"
+},
+{
+"repo": "react/react",
+"pr": 35270,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-12-02T20:33:46Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 35313,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-12-06T18:25:01Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 35353,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-12-12T14:03:14Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 35365,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-12-15T23:24:25Z",
+"first_kind": "inline"
+},
+{
+"repo": "react/react",
+"pr": 35589,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2026-01-21T20:38:09Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 35593,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2026-01-22T00:23:23Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 36743,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2026-06-10T19:06:01Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 36752,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2026-06-11T23:53:45Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 36767,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2026-07-02T05:07:35Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 36809,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2026-06-17T23:06:32Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 36811,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2026-06-22T21:30:18Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 36912,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2026-07-06T23:54:06Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 37161,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2026-08-12T01:04:49Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 37163,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2026-08-12T01:08:24Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 37164,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2026-08-12T01:08:26Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 37165,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2026-08-12T01:08:29Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 37166,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2026-08-12T01:08:32Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 37167,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2026-08-12T01:08:34Z",
+"first_kind": "review"
+},
+{
+"repo": "react/react",
+"pr": 37169,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2026-08-12T01:08:38Z",
+"first_kind": "review"
+},
+{
+"repo": "reactjs/react.dev",
+"pr": 6723,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-03-29T19:03:19Z",
+"first_kind": "merged"
+},
+{
+"repo": "reactjs/react.dev",
+"pr": 6870,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-05-16T16:37:42Z",
+"first_kind": "comment"
+},
+{
+"repo": "reactjs/react.dev",
+"pr": 6875,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2024-05-17T06:19:42Z",
+"first_kind": "comment"
+},
+{
+"repo": "reactjs/react.dev",
+"pr": 7279,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-03-25T21:28:37Z",
+"first_kind": "comment"
+},
+{
+"repo": "reactjs/react.dev",
+"pr": 7458,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-01-27T17:32:53Z",
+"first_kind": "comment"
+},
+{
+"repo": "reactjs/react.dev",
+"pr": 7460,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-01-27T17:26:17Z",
+"first_kind": "review"
+},
+{
+"repo": "reactjs/react.dev",
+"pr": 7612,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-02-16T19:41:44Z",
+"first_kind": "comment"
+},
+{
+"repo": "reactjs/react.dev",
+"pr": 7615,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-02-16T19:43:14Z",
+"first_kind": "comment"
+},
+{
+"repo": "reactjs/react.dev",
+"pr": 7762,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-04-23T00:52:11Z",
+"first_kind": "comment"
+},
+{
+"repo": "reactjs/react.dev",
+"pr": 7772,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-04-23T14:46:38Z",
+"first_kind": "review"
+},
+{
+"repo": "reactjs/react.dev",
+"pr": 7967,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-09-03T16:47:58Z",
+"first_kind": "review"
+},
+{
+"repo": "reactjs/react.dev",
+"pr": 8005,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-09-22T13:52:06Z",
+"first_kind": "review"
+},
+{
+"repo": "reactjs/react.dev",
+"pr": 8027,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-10-01T01:01:52Z",
+"first_kind": "comment"
+},
+{
+"repo": "reactjs/react.dev",
+"pr": 8030,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-10-01T15:10:32Z",
+"first_kind": "review"
+},
+{
+"repo": "reactjs/react.dev",
+"pr": 8082,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2025-10-16T21:06:35Z",
+"first_kind": "review"
+},
+{
+"repo": "reactjs/server-components-demo",
+"pr": 29,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2020-12-24T17:00:44Z",
+"first_kind": "comment"
+},
+{
+"repo": "reactjs/server-components-demo",
+"pr": 42,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2021-01-11T16:25:43Z",
+"first_kind": "comment"
+},
+{
+"repo": "reactjs/server-components-demo",
+"pr": 68,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2023-09-19T16:44:36Z",
+"first_kind": "comment"
+},
+{
+"repo": "reactjs/server-components-demo",
+"pr": 9,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2020-12-22T03:07:53Z",
+"first_kind": "merged"
+},
+{
+"repo": "relayjs/eslint-plugin-relay",
+"pr": 129,
+"label": "ship",
+"rule": "approved_or_merged",
+"first_t": "2022-03-07T19:01:45Z",
+"first_kind": "comment"
+},
+{
+"repo": "relayjs/eslint-plugin-relay",
+"pr": 94,
+"label": "reject",
+"rule": "closed_unmerged_by_her",
+"first_t": "2021-02-05T20:09:30Z",
+"first_kind": "comment"
+},
+{
+"repo": "typed-ember/ember-cli-typescript",
+"pr": 22,
+"label": "request_changes",
+"rule": "commented_then_author_pushed",
+"first_t": "2017-04-19T22:46:53Z",
+"first_kind": "review"
+}
+]

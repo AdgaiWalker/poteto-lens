@@ -1,0 +1,16 @@
+{"id": "DockYard/ember-route-action-helper#88", "arm": "baseline", "parsed": "ship", "raw_chars": 5, "DIAGNOSTIC": true, "not_scored": true}
+{"id": "adopted-ember-addons/ember-changeset#52", "arm": "baseline", "parsed": "ship", "raw_chars": 5, "DIAGNOSTIC": true, "not_scored": true}
+{"id": "meta/relay#3408", "arm": "baseline", "parsed": "ship", "raw_chars": 5, "DIAGNOSTIC": true, "not_scored": true}
+{"id": "react/react#25143", "arm": "baseline", "parsed": "request_changes", "raw_chars": 16, "DIAGNOSTIC": true, "not_scored": true}
+{"id": "react/react#26152", "arm": "baseline", "parsed": "ship", "raw_chars": 5, "DIAGNOSTIC": true, "not_scored": true}
+{"id": "react/react#27142", "arm": "baseline", "parsed": "ship", "raw_chars": 5, "DIAGNOSTIC": true, "not_scored": true}
+{"id": "react/react#27709", "arm": "baseline", "parsed": "request_changes", "raw_chars": 16, "DIAGNOSTIC": true, "not_scored": true}
+{"id": "react/react#32758", "arm": "baseline", "parsed": "ship", "raw_chars": 5, "DIAGNOSTIC": true, "not_scored": true}
+{"id": "DockYard/ember-route-action-helper#88", "arm": "rules", "parsed": "ask_evidence", "raw_chars": 13, "DIAGNOSTIC": true, "not_scored": true}
+{"id": "adopted-ember-addons/ember-changeset#52", "arm": "rules", "parsed": "reject", "raw_chars": 7, "DIAGNOSTIC": true, "not_scored": true}
+{"id": "meta/relay#3408", "arm": "rules", "parsed": "ship", "raw_chars": 5, "DIAGNOSTIC": true, "not_scored": true}
+{"id": "react/react#25143", "arm": "rules", "parsed": "request_changes", "raw_chars": 16, "DIAGNOSTIC": true, "not_scored": true}
+{"id": "react/react#26152", "arm": "rules", "parsed": "ship", "raw_chars": 5, "DIAGNOSTIC": true, "not_scored": true}
+{"id": "react/react#27142", "arm": "rules", "parsed": "ship", "raw_chars": 5, "DIAGNOSTIC": true, "not_scored": true}
+{"id": "react/react#27709", "arm": "rules", "parsed": "request_changes", "raw_chars": 16, "DIAGNOSTIC": true, "not_scored": true}
+{"id": "react/react#32758", "arm": "rules", "parsed": "ship", "raw_chars": 5, "DIAGNOSTIC": true, "not_scored": true}

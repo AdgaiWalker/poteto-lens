@@ -1,0 +1,140 @@
+{
+ "DIAGNOSTIC": true,
+ "annotator": "Pi -> magpie/opencode-go/deepseek-v4.1-flash, sees only her words (no review state, no later events)",
+ "labels": {
+  "adopted-ember-addons/ember-changeset-validations#56": "request_changes",
+  "DockYard/ember-in-viewport#103": "ask_evidence",
+  "adopted-ember-addons/ember-metrics#128": "ask_evidence",
+  "adopted-ember-addons/ember-metrics#164": "ask_evidence",
+  "react/react#31067": "reject",
+  "react/react#30823": "reject",
+  "adopted-ember-addons/ember-metrics#115": "reject",
+  "react/react#31064": "reject",
+  "react/react#31450": "reject",
+  "adopted-ember-addons/ember-metrics#119": "reject",
+  "react/react#29074": "unclear",
+  "adopted-ember-addons/ember-changeset#158": "ask_evidence",
+  "relayjs/eslint-plugin-relay#94": "reject",
+  "react/react#31022": "reject",
+  "react/react#31181": "unclear",
+  "react/react#32023": "reject",
+  "react/react#32419": "reject",
+  "adopted-ember-addons/ember-metrics#125": "request_changes",
+  "react/react#31271": "unclear",
+  "react/react#29094": "reject",
+  "react/react#32334": "unclear",
+  "adopted-ember-addons/ember-metrics#93": "request_changes",
+  "react/react#31280": "reject",
+  "react/react#31419": "reject",
+  "adopted-ember-addons/ember-metrics#183": "reject",
+  "adopted-ember-addons/ember-cli-flash#209": "ask_evidence",
+  "adopted-ember-addons/ember-changeset#148": "request_changes",
+  "DockYard/ember-in-viewport#97": "request_changes",
+  "adopted-ember-addons/ember-changeset-validations#16": "ship",
+  "meta/relay#3521": "request_changes",
+  "react/react#29656": "ship",
+  "adopted-ember-addons/ember-changeset-validations#118": "request_changes",
+  "DockYard/ember-composable-helpers#211": "request_changes",
+  "adopted-ember-addons/ember-changeset#152": "request_changes",
+  "meta/relay#3402": "ship",
+  "react/react#31386": "ask_evidence",
+  "react/react#28831": "ship",
+  "DockYard/ember-composable-helpers#207": "request_changes",
+  "adopted-ember-addons/ember-changeset-validations#140": "reject",
+  "adopted-ember-addons/ember-changeset-validations#98": "request_changes",
+  "bluesky-social/social-app#5898": "request_changes",
+  "adopted-ember-addons/ember-changeset#179": "ship",
+  "typed-ember/ember-cli-typescript#22": "request_changes",
+  "adopted-ember-addons/ember-changeset-validations#142": "request_changes",
+  "adopted-ember-addons/ember-changeset#117": "ask_evidence",
+  "react/react#25465": "request_changes",
+  "react/react#26204": "request_changes",
+  "react/react#25259": "ask_evidence",
+  "react/react#29167": "unclear",
+  "react/react#25973": "ship",
+  "react/react#34555": "unclear",
+  "react/react#37167": "ship",
+  "react/react#33750": "unclear",
+  "react/react#25831": "unclear",
+  "react/react#30651": "unclear",
+  "adopted-ember-addons/ember-changeset-validations#100": "unclear",
+  "react/react#33096": "unclear",
+  "react/react#35148": "unclear",
+  "reactjs/react.dev#7458": "unclear",
+  "react/react#30303": "ship",
+  "react/react#37169": "ship",
+  "react/react#36767": "unclear",
+  "react/react#30318": "unclear",
+  "adopted-ember-addons/ember-changeset-validations#81": "ship",
+  "react/react#36743": "unclear",
+  "react/react#32219": "unclear",
+  "react/react#35365": "ship",
+  "reactjs/server-components-demo#29": "unclear",
+  "react/react#34026": "unclear",
+  "offirgolan/ember-parachute#31": "ship",
+  "adopted-ember-addons/ember-changeset-validations#128": "unclear"
+ },
+ "n_total": 71,
+ "pi_dist": {
+  "request_changes": 16,
+  "ask_evidence": 8,
+  "reject": 15,
+  "unclear": 20,
+  "ship": 12
+ },
+ "n_clear": 51,
+ "agree": 0.725,
+ "kappa": 0.617,
+ "by_rule": {
+  "approved_or_merged": [
+   7,
+   7
+  ],
+  "closed_unmerged_by_her": [
+   17,
+   14
+  ],
+  "commented_then_author_pushed": [
+   15,
+   8
+  ],
+  "evidence_request_text": [
+   4,
+   3
+  ],
+  "review_changes_requested": [
+   8,
+   5
+  ]
+ },
+ "confusion_rule_x_pi": {
+  "ship": {
+   "ship": 7,
+   "request_changes": 0,
+   "reject": 0,
+   "ask_evidence": 0,
+   "unclear": 16
+  },
+  "request_changes": {
+   "ship": 5,
+   "request_changes": 13,
+   "reject": 1,
+   "ask_evidence": 4,
+   "unclear": 0
+  },
+  "reject": {
+   "ship": 0,
+   "request_changes": 2,
+   "reject": 14,
+   "ask_evidence": 1,
+   "unclear": 4
+  },
+  "ask_evidence": {
+   "ship": 0,
+   "request_changes": 1,
+   "reject": 0,
+   "ask_evidence": 3,
+   "unclear": 0
+  }
+ }
+}
