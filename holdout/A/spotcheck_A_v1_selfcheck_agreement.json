@@ -1,0 +1,126 @@
+{
+  "annotator": "rule-author-selfcheck",
+  "disclosure": "规则作者自检，不是独立标注者；门槛因此变弱",
+  "n": 24,
+  "four_class": {
+    "kappa": 0.8341,
+    "po": 0.875,
+    "pe": 0.2465,
+    "labels": [
+      "ship",
+      "request_changes",
+      "reject",
+      "ask_evidence",
+      "unclear"
+    ],
+    "confusion_gold_rows_self_cols": [
+      [
+        7,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        6,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        2,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "three_class": {
+    "kappa": 0.8776,
+    "po": 0.9167,
+    "pe": 0.3194,
+    "labels": [
+      "ship",
+      "request_changes",
+      "reject",
+      "unclear"
+    ],
+    "confusion_gold_rows_self_cols": [
+      [
+        7,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        9,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "note": "ask_evidence merged into request_changes; unclear kept as separate non-matching class"
+  },
+  "four_class_excluding_unclear_items": {
+    "n": 22,
+    "kappa": 0.9373,
+    "po": 0.9545
+  },
+  "three_class_excluding_unclear_items": {
+    "n": 22,
+    "kappa": 1.0,
+    "po": 1.0
+  },
+  "disagreements": [
+    {
+      "id": "react/react#29656",
+      "self": "unclear",
+      "gold": "request_changes",
+      "rationale": "首小时仅 commented + 行内 FYI（包未发布到 npm）。无批准/要改/关闭/要证据。FYI 不构成「合并前必须改」。"
+    },
+    {
+      "id": "adopted-ember-addons/ember-metrics#164",
+      "self": "unclear",
+      "gold": "ask_evidence",
+      "rationale": "首小时只问 ember-cli 版本并提及自己别处有类似测试；无批准/CR/关单/要证据请求。数月后才关，超出 7 天 reject 窗。"
+    },
+    {
+      "id": "adopted-ember-addons/ember-changeset-validations#56",
+      "self": "request_changes",
+      "gold": "ask_evidence",
+      "rationale": "首小时多条行内 + 评论要求保留 README、加 blueprint 等实质修改；之后她合并。属事实型要求修改。"
+    }
+  ],
+  "pass_threshold_0_6": {
+    "four_class": true,
+    "three_class": true
+  }
+}

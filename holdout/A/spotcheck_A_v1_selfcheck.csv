@@ -1,0 +1,25 @@
+id,selfcheck_label,rationale
+DockYard/ember-in-viewport#97,request_changes,"首小时只评论「Tests are failing, can you fix please?」；无正式 review 状态。属要作者改动（修失败测试），非要证据。窗口后作者有提交且 PR 合并 → 事实型 request_changes。"
+react/react#29656,unclear,首小时仅 commented + 行内 FYI（包未发布到 npm）。无批准/要改/关闭/要证据。FYI 不构成「合并前必须改」。
+react/react#34026,ship,首小时 review state=approved。
+react/react#33750,ship,首小时 review state=approved。
+react/react#31064,reject,首小时评论拒绝接受此类 README 改动并关闭未合并 PR。
+DockYard/ember-in-viewport#103,ask_evidence,首小时评论「Did you run any preliminary tests for the performance improvements?」——点名要性能测试证据，请求句。未关单、无正式 CR/批准。
+adopted-ember-addons/ember-changeset-validations#100,ship,首小时她合并了 PR。
+react/react#31450,reject,首小时评论不接受此类 refactor PR 并关闭未合并。
+adopted-ember-addons/ember-changeset#152,request_changes,首小时 review state=changes_requested（格式 + 更新 README）。
+adopted-ember-addons/ember-metrics#93,reject,首小时说明应用 invoke、不要加方法，并关闭未合并。
+react/react#29167,ship,首小时她合并了 PR。
+react/react#29094,reject,首小时称已在另一 PR 修复并关闭未合并。
+typed-ember/ember-cli-typescript#22,request_changes,首小时行内指出 invalid json；无正式 CR。窗口后作者提交修复且 PR 合并 → 事实型 request_changes。
+meta/relay#3521,request_changes,首小时 review state=changes_requested（要求改源文档）。关闭者是 bot，非她。
+adopted-ember-addons/ember-changeset-validations#16,request_changes,首小时多条行内实质改动要求；窗口后作者提交，她随后合并 → 事实型 request_changes。
+reactjs/server-components-demo#29,ship,首小时她合并了 PR。
+adopted-ember-addons/ember-changeset#117,request_changes,首小时 review state=changes_requested（正文虽要加测试，但正式 CR 状态优先于 ask_evidence）。
+adopted-ember-addons/ember-metrics#128,ask_evidence,首小时仅评论「Could you please add a test?」——点名要测试证据的请求句；无正式 CR/批准。
+react/react#30303,ship,首小时 review state=approved。
+adopted-ember-addons/ember-metrics#119,reject,首小时评论 Closed in favor of #118 并关闭未合并。
+adopted-ember-addons/ember-changeset-validations#128,ship,首小时她合并了 PR。
+adopted-ember-addons/ember-metrics#125,reject,首小时说明 polyfill 仍需要并关闭未合并。
+adopted-ember-addons/ember-metrics#164,unclear,首小时只问 ember-cli 版本并提及自己别处有类似测试；无批准/CR/关单/要证据请求。数月后才关，超出 7 天 reject 窗。
+adopted-ember-addons/ember-changeset-validations#56,request_changes,首小时多条行内 + 评论要求保留 README、加 blueprint 等实质修改；之后她合并。属事实型要求修改。
